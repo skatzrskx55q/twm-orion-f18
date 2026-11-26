@@ -1,0 +1,206 @@
+{
+  "research/TWM_ORION_F18/README_START_HERE_RU.md": {
+    "sha256": "2b41291aab750d66bd60d8e6d2e649da749fc2fbd501e43760558ef942f761fc",
+    "size": 3444
+  },
+  "research/TWM_ORION_F18/checkpoints/ce_control_1021.pt": {
+    "sha256": "8da58a75b848981a0b94f184be14dffce8d496ea21e75cbd66bcea5f80186edf",
+    "size": 188343
+  },
+  "research/TWM_ORION_F18/checkpoints/ce_control_1023.pt": {
+    "sha256": "4e7eec674adc53e9c811c26629ac7cf31d2c0df956a768bc67d3152607096487",
+    "size": 188343
+  },
+  "research/TWM_ORION_F18/checkpoints/paired_swap_1021.pt": {
+    "sha256": "bf9b2814b49162ccd630355418b780b80271f0fb16665010fd1a41dc14dfcdbf",
+    "size": 188369
+  },
+  "research/TWM_ORION_F18/checkpoints/paired_swap_1023.pt": {
+    "sha256": "7a47f31db8bee7b2961f3f2baa7d8376a0483d8d8180cd5263455700949afbda",
+    "size": 188369
+  },
+  "research/TWM_ORION_F18/code/__pycache__/orion_f18.cpython-313.pyc": {
+    "sha256": "d33c2cd30a6b0d7cb73951a0c08880894d996b21ae298416f479fbcd9e402808",
+    "size": 36845
+  },
+  "research/TWM_ORION_F18/code/coverage.py": {
+    "sha256": "471006ea277380bd76bffd143540b1ba2298c980493d835df44c835bbddff200",
+    "size": 1771
+  },
+  "research/TWM_ORION_F18/code/orion_f18.py": {
+    "sha256": "e2c83e153d417947f5ce1405d5096bfe237f6517864b1a20ddc41771cbe458bc",
+    "size": 19316
+  },
+  "research/TWM_ORION_F18/code/posthoc_analysis.py": {
+    "sha256": "902b51203299dab04e6e23bbce223ffbc3db88d9247c91405b12e81e333438f2",
+    "size": 2486
+  },
+  "research/TWM_ORION_F18/code/repro_check.py": {
+    "sha256": "b3b5c68d9281d33470a7c86f3a316211596057e6772664bf47714b51d50889ed",
+    "size": 1758
+  },
+  "research/TWM_ORION_F18/configs/ENVIRONMENT.json": {
+    "sha256": "039c8d30ed729aaae3a1ea3819f8c1cb0b758fa5ae2d7ccd7b1176c487745a8a",
+    "size": 234
+  },
+  "research/TWM_ORION_F18/configs/PROTOCOL_FROZEN.json": {
+    "sha256": "031a0416c26387b70e6661c80b6ff905d822c851c1c2ea7f7209a4eeda543a28",
+    "size": 2516
+  },
+  "research/TWM_ORION_F18/configs/PROTOCOL_SHA256.txt": {
+    "sha256": "e54dfeb49a9e5d5e455109c200bbbb3a990348798ee6110036a7a96b74a778c0",
+    "size": 65
+  },
+  "research/TWM_ORION_F18/docs/HISTORY_APPEND_RU.md": {
+    "sha256": "32dbde23ee99b2b2dcbd4aaf9d790fd16f6b20299db94a567c041ba29daca9bb",
+    "size": 1348
+  },
+  "research/TWM_ORION_F18/docs/PLAIN_LANGUAGE_RU.md": {
+    "sha256": "5a290f7b574933c22fec35d9696bbfe729771bbbcfbbd32230517026af16dd83",
+    "size": 2437
+  },
+  "research/TWM_ORION_F18/docs/TECHNICAL_REPORT_RU.md": {
+    "sha256": "8493837f3bf65d939e4567ea4d117644b996fecb7919b8d0a601376f7f03ff5e",
+    "size": 13670
+  },
+  "research/TWM_ORION_F18/results/EXAM_UNLOCKED": {
+    "sha256": "17d3f95fca5cb7b1614aa981acd0ab1006bf609ecab5f99f0f05835199b0c506",
+    "size": 73
+  },
+  "research/TWM_ORION_F18/results/POSTHOC_ANALYSIS.json": {
+    "sha256": "86ce9eb40346c1cb150723e938168d46723e07c6d11f9940c480376fc7e9062b",
+    "size": 1607
+  },
+  "research/TWM_ORION_F18/results/POSTHOC_COVERAGE.json": {
+    "sha256": "57d62e863d942ebbb12daf24b6ddc9e7e127ac40a6fd9b87b17be93ccc82627c",
+    "size": 616
+  },
+  "research/TWM_ORION_F18/results/QA_RECORD.json": {
+    "sha256": "c5cd3f941557be2321fcce4f020083dcd1462304c8bae66ff0f796a480184355",
+    "size": 1427
+  },
+  "research/TWM_ORION_F18/results/SUMMARY.json": {
+    "sha256": "1dafb4436665207dea5fb842d694664ffc66758a6dfdd1a181bb3513b43dd0b2",
+    "size": 2453
+  },
+  "research/TWM_ORION_F18/results/bench_dataset.log": {
+    "sha256": "f023160d7d373fd80556c4c3230f3241f83be3688d4ea77e467c59983ffc5135",
+    "size": 3717
+  },
+  "research/TWM_ORION_F18/results/coverage.exit": {
+    "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "size": 2
+  },
+  "research/TWM_ORION_F18/results/coverage.log": {
+    "sha256": "b4204fc4d62a980848f77daf79ac58260e74f6444141aec9d0f481c2eea49f65",
+    "size": 1118
+  },
+  "research/TWM_ORION_F18/results/exam_1021.exit": {
+    "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "size": 2
+  },
+  "research/TWM_ORION_F18/results/exam_1021.json": {
+    "sha256": "afa5fcc34e483f73ab308bb11bcec589acbb32f895d8a30b917ab00aedc60203",
+    "size": 51972
+  },
+  "research/TWM_ORION_F18/results/exam_1021.log": {
+    "sha256": "3ac2573e43c636a5ab3219bafb4130298c55759c0abdc972e2b8753dcf5e124e",
+    "size": 944
+  },
+  "research/TWM_ORION_F18/results/exam_1023.exit": {
+    "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "size": 2
+  },
+  "research/TWM_ORION_F18/results/exam_1023.json": {
+    "sha256": "4762b12d839afd80ed0156b6711a5e7b1aba8f705cc45cd5ec845ceada01ed37",
+    "size": 51975
+  },
+  "research/TWM_ORION_F18/results/exam_1023.log": {
+    "sha256": "a2ee029e4edb4b9a8e42d5158ff7089effa02337bf0565f72f12d9eb0e6a2ffa",
+    "size": 944
+  },
+  "research/TWM_ORION_F18/results/paired_exam_1021.exit": {
+    "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "size": 2
+  },
+  "research/TWM_ORION_F18/results/paired_exam_1021.json": {
+    "sha256": "0f399a5c2a1811964e11c90c4b262906fc6d76736c2065ecdb36e51e753057b6",
+    "size": 17153
+  },
+  "research/TWM_ORION_F18/results/paired_exam_1021.log": {
+    "sha256": "c62b9d97af4482deed2fd32f5fb501e4448f17f3adc2b2277e692c35b37bc95b",
+    "size": 1166
+  },
+  "research/TWM_ORION_F18/results/paired_exam_1023.exit": {
+    "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "size": 2
+  },
+  "research/TWM_ORION_F18/results/paired_exam_1023.json": {
+    "sha256": "7041ee3ecb55b91dc18f84fc1b924d34c20496ef0fcd7dfad05447db720c4a46",
+    "size": 16624
+  },
+  "research/TWM_ORION_F18/results/paired_exam_1023.log": {
+    "sha256": "fd59b9f183e0018883fef9d8934a45deb730e721f661b4cd381f42c748e8479c",
+    "size": 1164
+  },
+  "research/TWM_ORION_F18/results/repro_check.log": {
+    "sha256": "31719d0c8e298f6f2606696c8f9341421697a0893a46879ff71c632e6fbc52cd",
+    "size": 899
+  },
+  "research/TWM_ORION_F18/results/rollout_1021.exit": {
+    "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "size": 2
+  },
+  "research/TWM_ORION_F18/results/rollout_1021.json": {
+    "sha256": "703ecc7a9c72f1956a4c6d3deee681ed675cf86b9576020a4a3e09d93c58d898",
+    "size": 37113
+  },
+  "research/TWM_ORION_F18/results/rollout_1021.log": {
+    "sha256": "eb7fd5a541efda57f9026add339519dac80c21c7ac02e03c27848340a5665940",
+    "size": 760
+  },
+  "research/TWM_ORION_F18/results/rollout_1023.exit": {
+    "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "size": 2
+  },
+  "research/TWM_ORION_F18/results/rollout_1023.json": {
+    "sha256": "7a02e932ccdefd0977831465f1933614fda05ab64f2d52c4741316c852b1f27b",
+    "size": 64308
+  },
+  "research/TWM_ORION_F18/results/rollout_1023.log": {
+    "sha256": "e531b7d511ae84bfda0dc223bad9b5d221a8fbd25b23b7cd57133d6b485cc8d9",
+    "size": 760
+  },
+  "research/TWM_ORION_F18/results/train_1021.exit": {
+    "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "size": 2
+  },
+  "research/TWM_ORION_F18/results/train_1021.json": {
+    "sha256": "9d62d67fb6c09babf57bb1922d9ae55d8250f1192e7f41d44ae0a33a2cf262fa",
+    "size": 2801
+  },
+  "research/TWM_ORION_F18/results/train_1021.log": {
+    "sha256": "595c466d6e8207eb23f2957e2b36ec3af99d34225b83af2e8c16398e6653479e",
+    "size": 1079
+  },
+  "research/TWM_ORION_F18/results/train_1023.exit": {
+    "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "size": 2
+  },
+  "research/TWM_ORION_F18/results/train_1023.json": {
+    "sha256": "2db6753adcd908575a2d971449f2020cd7d04acc7ad8cb900f48144dddceffd1",
+    "size": 2806
+  },
+  "research/TWM_ORION_F18/results/train_1023.log": {
+    "sha256": "e19a591e58294b3e06f41432499122b3fa819efcadd3685b049cf1f907ec5325",
+    "size": 1081
+  },
+  "research/TWM_ORION_F18/upstream_F17.zip": {
+    "sha256": "2f3245a2a9a7c0a7154cb0075eb0191bdbab422db60cc58b0b15cef09c228720",
+    "size": 46939627
+  },
+  "research/TWM_ORION_F18/MANIFEST_SHA256.txt": {
+    "sha256": "f0918f6b0437338392c14b06fc3c1daa5a31d22eadb311e16cf01f1f201a7a59",
+    "size": 4581
+  }
+}

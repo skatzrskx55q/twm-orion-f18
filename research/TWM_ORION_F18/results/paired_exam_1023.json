@@ -1,0 +1,1052 @@
+{
+  "model_seed": 1023,
+  "protocol_sha256": "031a0416c26387b70e6661c80b6ff905d822c851c1c2ea7f7209a4eeda543a28",
+  "pairs": 23,
+  "mining_failures": [
+    {
+      "index": 19,
+      "error": "Cannot find informative pair for exam idx=19; preregistered cap reached"
+    }
+  ],
+  "requested_pairs": 24,
+  "models": {
+    "F17_query_attention": {
+      "individual_correct": 15,
+      "n": 46,
+      "both_correct": 0,
+      "pairs": 23,
+      "predictions_different": 3,
+      "ce": 1.848448395729065
+    },
+    "ce_control": {
+      "individual_correct": 17,
+      "n": 46,
+      "both_correct": 0,
+      "pairs": 23,
+      "predictions_different": 0,
+      "ce": 1.5892537832260132
+    },
+    "paired_swap": {
+      "individual_correct": 15,
+      "n": 46,
+      "both_correct": 1,
+      "pairs": 23,
+      "predictions_different": 5,
+      "ce": 2.153646469116211
+    }
+  },
+  "records": [
+    {
+      "ws": 1062373947,
+      "labels": [
+        10,
+        8
+      ],
+      "counts": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "models": {
+        "F17_query_attention": {
+          "masks": [
+            10,
+            10
+          ],
+          "both_correct": false
+        },
+        "ce_control": {
+          "masks": [
+            10,
+            10
+          ],
+          "both_correct": false
+        },
+        "paired_swap": {
+          "masks": [
+            10,
+            10
+          ],
+          "both_correct": false
+        }
+      }
+    },
+    {
+      "ws": 1062574768,
+      "labels": [
+        2,
+        1
+      ],
+      "counts": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "models": {
+        "F17_query_attention": {
+          "masks": [
+            6,
+            6
+          ],
+          "both_correct": false
+        },
+        "ce_control": {
+          "masks": [
+            5,
+            5
+          ],
+          "both_correct": false
+        },
+        "paired_swap": {
+          "masks": [
+            1,
+            5
+          ],
+          "both_correct": false
+        }
+      }
+    },
+    {
+      "ws": 1062811028,
+      "labels": [
+        2,
+        1
+      ],
+      "counts": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "models": {
+        "F17_query_attention": {
+          "masks": [
+            2,
+            2
+          ],
+          "both_correct": false
+        },
+        "ce_control": {
+          "masks": [
+            2,
+            2
+          ],
+          "both_correct": false
+        },
+        "paired_swap": {
+          "masks": [
+            2,
+            2
+          ],
+          "both_correct": false
+        }
+      }
+    },
+    {
+      "ws": 1063070914,
+      "labels": [
+        10,
+        9
+      ],
+      "counts": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "models": {
+        "F17_query_attention": {
+          "masks": [
+            9,
+            9
+          ],
+          "both_correct": false
+        },
+        "ce_control": {
+          "masks": [
+            9,
+            9
+          ],
+          "both_correct": false
+        },
+        "paired_swap": {
+          "masks": [
+            9,
+            9
+          ],
+          "both_correct": false
+        }
+      }
+    },
+    {
+      "ws": 1063448930,
+      "labels": [
+        12,
+        6
+      ],
+      "counts": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "models": {
+        "F17_query_attention": {
+          "masks": [
+            4,
+            2
+          ],
+          "both_correct": false
+        },
+        "ce_control": {
+          "masks": [
+            12,
+            12
+          ],
+          "both_correct": false
+        },
+        "paired_swap": {
+          "masks": [
+            12,
+            12
+          ],
+          "both_correct": false
+        }
+      }
+    },
+    {
+      "ws": 1063484369,
+      "labels": [
+        9,
+        10
+      ],
+      "counts": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "models": {
+        "F17_query_attention": {
+          "masks": [
+            9,
+            9
+          ],
+          "both_correct": false
+        },
+        "ce_control": {
+          "masks": [
+            9,
+            9
+          ],
+          "both_correct": false
+        },
+        "paired_swap": {
+          "masks": [
+            9,
+            9
+          ],
+          "both_correct": false
+        }
+      }
+    },
+    {
+      "ws": 1063720629,
+      "labels": [
+        7,
+        6
+      ],
+      "counts": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "models": {
+        "F17_query_attention": {
+          "masks": [
+            7,
+            7
+          ],
+          "both_correct": false
+        },
+        "ce_control": {
+          "masks": [
+            7,
+            7
+          ],
+          "both_correct": false
+        },
+        "paired_swap": {
+          "masks": [
+            7,
+            7
+          ],
+          "both_correct": false
+        }
+      }
+    },
+    {
+      "ws": 1064098645,
+      "labels": [
+        14,
+        10
+      ],
+      "counts": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "models": {
+        "F17_query_attention": {
+          "masks": [
+            10,
+            10
+          ],
+          "both_correct": false
+        },
+        "ce_control": {
+          "masks": [
+            10,
+            10
+          ],
+          "both_correct": false
+        },
+        "paired_swap": {
+          "masks": [
+            10,
+            6
+          ],
+          "both_correct": false
+        }
+      }
+    },
+    {
+      "ws": 1064204962,
+      "labels": [
+        14,
+        13
+      ],
+      "counts": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "models": {
+        "F17_query_attention": {
+          "masks": [
+            14,
+            14
+          ],
+          "both_correct": false
+        },
+        "ce_control": {
+          "masks": [
+            14,
+            14
+          ],
+          "both_correct": false
+        },
+        "paired_swap": {
+          "masks": [
+            14,
+            14
+          ],
+          "both_correct": false
+        }
+      }
+    },
+    {
+      "ws": 1064453035,
+      "labels": [
+        14,
+        13
+      ],
+      "counts": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "models": {
+        "F17_query_attention": {
+          "masks": [
+            14,
+            14
+          ],
+          "both_correct": false
+        },
+        "ce_control": {
+          "masks": [
+            5,
+            5
+          ],
+          "both_correct": false
+        },
+        "paired_swap": {
+          "masks": [
+            5,
+            5
+          ],
+          "both_correct": false
+        }
+      }
+    },
+    {
+      "ws": 1064677482,
+      "labels": [
+        10,
+        6
+      ],
+      "counts": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "models": {
+        "F17_query_attention": {
+          "masks": [
+            10,
+            10
+          ],
+          "both_correct": false
+        },
+        "ce_control": {
+          "masks": [
+            10,
+            10
+          ],
+          "both_correct": false
+        },
+        "paired_swap": {
+          "masks": [
+            10,
+            10
+          ],
+          "both_correct": false
+        }
+      }
+    },
+    {
+      "ws": 1064913742,
+      "labels": [
+        14,
+        13
+      ],
+      "counts": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "models": {
+        "F17_query_attention": {
+          "masks": [
+            5,
+            5
+          ],
+          "both_correct": false
+        },
+        "ce_control": {
+          "masks": [
+            5,
+            5
+          ],
+          "both_correct": false
+        },
+        "paired_swap": {
+          "masks": [
+            5,
+            5
+          ],
+          "both_correct": false
+        }
+      }
+    },
+    {
+      "ws": 1065150002,
+      "labels": [
+        11,
+        10
+      ],
+      "counts": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "models": {
+        "F17_query_attention": {
+          "masks": [
+            14,
+            14
+          ],
+          "both_correct": false
+        },
+        "ce_control": {
+          "masks": [
+            14,
+            14
+          ],
+          "both_correct": false
+        },
+        "paired_swap": {
+          "masks": [
+            14,
+            14
+          ],
+          "both_correct": false
+        }
+      }
+    },
+    {
+      "ws": 1065386262,
+      "labels": [
+        11,
+        15
+      ],
+      "counts": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "models": {
+        "F17_query_attention": {
+          "masks": [
+            15,
+            15
+          ],
+          "both_correct": false
+        },
+        "ce_control": {
+          "masks": [
+            15,
+            15
+          ],
+          "both_correct": false
+        },
+        "paired_swap": {
+          "masks": [
+            11,
+            15
+          ],
+          "both_correct": true
+        }
+      }
+    },
+    {
+      "ws": 1065646148,
+      "labels": [
+        9,
+        8
+      ],
+      "counts": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "models": {
+        "F17_query_attention": {
+          "masks": [
+            8,
+            9
+          ],
+          "both_correct": false
+        },
+        "ce_control": {
+          "masks": [
+            9,
+            9
+          ],
+          "both_correct": false
+        },
+        "paired_swap": {
+          "masks": [
+            9,
+            9
+          ],
+          "both_correct": false
+        }
+      }
+    },
+    {
+      "ws": 1066059603,
+      "labels": [
+        10,
+        9
+      ],
+      "counts": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "models": {
+        "F17_query_attention": {
+          "masks": [
+            10,
+            10
+          ],
+          "both_correct": false
+        },
+        "ce_control": {
+          "masks": [
+            10,
+            10
+          ],
+          "both_correct": false
+        },
+        "paired_swap": {
+          "masks": [
+            10,
+            10
+          ],
+          "both_correct": false
+        }
+      }
+    },
+    {
+      "ws": 1066118668,
+      "labels": [
+        2,
+        1
+      ],
+      "counts": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "models": {
+        "F17_query_attention": {
+          "masks": [
+            1,
+            1
+          ],
+          "both_correct": false
+        },
+        "ce_control": {
+          "masks": [
+            1,
+            1
+          ],
+          "both_correct": false
+        },
+        "paired_swap": {
+          "masks": [
+            2,
+            2
+          ],
+          "both_correct": false
+        }
+      }
+    },
+    {
+      "ws": 1066354928,
+      "labels": [
+        13,
+        5
+      ],
+      "counts": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "models": {
+        "F17_query_attention": {
+          "masks": [
+            15,
+            15
+          ],
+          "both_correct": false
+        },
+        "ce_control": {
+          "masks": [
+            15,
+            15
+          ],
+          "both_correct": false
+        },
+        "paired_swap": {
+          "masks": [
+            15,
+            7
+          ],
+          "both_correct": false
+        }
+      }
+    },
+    {
+      "ws": 1066673879,
+      "labels": [
+        14,
+        10
+      ],
+      "counts": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "models": {
+        "F17_query_attention": {
+          "masks": [
+            14,
+            14
+          ],
+          "both_correct": false
+        },
+        "ce_control": {
+          "masks": [
+            14,
+            14
+          ],
+          "both_correct": false
+        },
+        "paired_swap": {
+          "masks": [
+            14,
+            14
+          ],
+          "both_correct": false
+        }
+      }
+    },
+    {
+      "ws": 1067087334,
+      "labels": [
+        5,
+        1
+      ],
+      "counts": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "models": {
+        "F17_query_attention": {
+          "masks": [
+            1,
+            9
+          ],
+          "both_correct": false
+        },
+        "ce_control": {
+          "masks": [
+            1,
+            1
+          ],
+          "both_correct": false
+        },
+        "paired_swap": {
+          "masks": [
+            11,
+            11
+          ],
+          "both_correct": false
+        }
+      }
+    },
+    {
+      "ws": 1067299968,
+      "labels": [
+        2,
+        1
+      ],
+      "counts": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "models": {
+        "F17_query_attention": {
+          "masks": [
+            1,
+            1
+          ],
+          "both_correct": false
+        },
+        "ce_control": {
+          "masks": [
+            10,
+            10
+          ],
+          "both_correct": false
+        },
+        "paired_swap": {
+          "masks": [
+            10,
+            10
+          ],
+          "both_correct": false
+        }
+      }
+    },
+    {
+      "ws": 1067571667,
+      "labels": [
+        13,
+        14
+      ],
+      "counts": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "models": {
+        "F17_query_attention": {
+          "masks": [
+            9,
+            9
+          ],
+          "both_correct": false
+        },
+        "ce_control": {
+          "masks": [
+            13,
+            13
+          ],
+          "both_correct": false
+        },
+        "paired_swap": {
+          "masks": [
+            9,
+            5
+          ],
+          "both_correct": false
+        }
+      }
+    },
+    {
+      "ws": 1067855179,
+      "labels": [
+        1,
+        5
+      ],
+      "counts": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "models": {
+        "F17_query_attention": {
+          "masks": [
+            5,
+            5
+          ],
+          "both_correct": false
+        },
+        "ce_control": {
+          "masks": [
+            5,
+            5
+          ],
+          "both_correct": false
+        },
+        "paired_swap": {
+          "masks": [
+            5,
+            5
+          ],
+          "both_correct": false
+        }
+      }
+    }
+  ]
+}

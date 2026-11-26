@@ -1,0 +1,27 @@
+{
+  "release": "0.1.0-research",
+  "id": "orion-f18",
+  "original_archive": "TWM_ORION_F18_COMPLETE_2026-11-02.zip",
+  "original_archive_sha256": "a5729011d1ad34d3a1615748b38fd9999fe51da461149ef5ed907c9af8080b23",
+  "native_directory": "research/TWM_ORION_F18",
+  "commands": {
+    "check": [
+      "code/repro_check.py"
+    ],
+    "demo": [
+      "code/orion_f18.py",
+      "tests"
+    ]
+  },
+  "current_check": {
+    "name": "f18",
+    "exit_code": 0,
+    "seconds": 5.94,
+    "command": [
+      "python",
+      "code/repro_check.py"
+    ]
+  },
+  "historical_status": "Negative diagnostic experiment",
+  "source_licenses": []
+}

@@ -1,0 +1,45 @@
+{
+  "project": "TWM ORION",
+  "stage": "F18",
+  "status": "NEGATIVE_EXPERIMENT_COMPLETED",
+  "decision": "REJECT_NO_SYSTEM_GAIN",
+  "environment": {
+    "python": "3.13.5",
+    "torch": "2.10.0+cpu",
+    "numpy": "2.3.5",
+    "device": "cpu"
+  },
+  "checkpoints": [
+    {
+      "name": "ce_control_1021.pt",
+      "sha256": "8da58a75b848981a0b94f184be14dffce8d496ea21e75cbd66bcea5f80186edf"
+    },
+    {
+      "name": "ce_control_1023.pt",
+      "sha256": "4e7eec674adc53e9c811c26629ac7cf31d2c0df956a768bc67d3152607096487"
+    },
+    {
+      "name": "paired_swap_1021.pt",
+      "sha256": "bf9b2814b49162ccd630355418b780b80271f0fb16665010fd1a41dc14dfcdbf"
+    },
+    {
+      "name": "paired_swap_1023.pt",
+      "sha256": "7a47f31db8bee7b2961f3f2baa7d8376a0483d8d8180cd5263455700949afbda"
+    }
+  ],
+  "verified": {
+    "train_seeds": [
+      1021,
+      1023
+    ],
+    "EXAM_recheck": "4 exam cases per seed x 3 models, exact",
+    "candidate_coverage": "192/192 on F18 exam",
+    "neural_scorer_no_oracle": true,
+    "permutation_invariance": "16 mask positions and 4 support observations; tested",
+    "autonomous_rollouts": "16 matched episodes per model, no state correction"
+  },
+  "limitations": [
+    "Paired diagnostic expected 48; one sample in seed 1023 was unobtainable within frozen mining cap and is explicitly recorded.",
+    "Synthetic 24 permutations of priority-order dynamics; no arbitrary new laws."
+  ]
+}

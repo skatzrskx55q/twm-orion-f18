@@ -1,0 +1,28 @@
+{
+  "stage": "TWM ORION F18",
+  "kind": "POSTHOC_EXPRESSIVITY_AUDIT",
+  "seeds": [
+    {
+      "parent": 821,
+      "model": 1021,
+      "n": 96,
+      "future_covered": 96,
+      "teacher_mask_in_neural_coverage": 96,
+      "multiple_mask_explanations": 0,
+      "teacher_future_exact": 96,
+      "gold_invalid": 0,
+      "seconds": 10.56
+    },
+    {
+      "parent": 823,
+      "model": 1023,
+      "n": 96,
+      "future_covered": 96,
+      "teacher_mask_in_neural_coverage": 96,
+      "multiple_mask_explanations": 0,
+      "teacher_future_exact": 96,
+      "gold_invalid": 0,
+      "seconds": 11.35
+    }
+  ]
+}

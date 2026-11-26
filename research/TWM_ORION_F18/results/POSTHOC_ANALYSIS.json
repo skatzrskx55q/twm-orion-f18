@@ -1,0 +1,71 @@
+{
+  "stage": "TWM ORION F18",
+  "kind": "POSTHOC_DESCRIPTIVE_NOT_PROMOTION",
+  "protocol_sha256": "031a0416c26387b70e6661c80b6ff905d822c851c1c2ea7f7209a4eeda543a28",
+  "unfiltered_exam_n": 192,
+  "paired_state_gain_swap_vs_ce_pp": -7.291666666666667,
+  "paired_bootstrap_95pp": [
+    -12.5,
+    -2.083333333333337
+  ],
+  "paired_exam_expected": 48,
+  "paired_exam_actual": 47,
+  "paired_exam_mining_failures": [
+    {
+      "seed": 1023,
+      "index": 19,
+      "error": "Cannot find informative pair for exam idx=19; preregistered cap reached"
+    }
+  ],
+  "first_errors": {
+    "F17_query_attention": {
+      "first_error_invalid": 1,
+      "first_error_valid_wrong": 7,
+      "prefix_0": 8,
+      "n": 16
+    },
+    "ce_control": {
+      "first_error_invalid": 2,
+      "first_error_valid_wrong": 6,
+      "prefix_0": 8,
+      "n": 16
+    },
+    "paired_swap": {
+      "first_error_invalid": 2,
+      "first_error_valid_wrong": 7,
+      "prefix_0": 9,
+      "n": 16
+    }
+  },
+  "halts": {
+    "F17_query_attention": {
+      "n": 16,
+      "halted": 16,
+      "mean_stop_at": 9.4375
+    },
+    "ce_control": {
+      "n": 16,
+      "halted": 16,
+      "mean_stop_at": 6.0625
+    },
+    "paired_swap": {
+      "n": 16,
+      "halted": 16,
+      "mean_stop_at": 5.375
+    }
+  },
+  "invalid_types": {
+    "F17_query_attention": {
+      "invalid_numeric_steps": 16,
+      "opposed_relations_steps": 0
+    },
+    "ce_control": {
+      "invalid_numeric_steps": 16,
+      "opposed_relations_steps": 0
+    },
+    "paired_swap": {
+      "invalid_numeric_steps": 16,
+      "opposed_relations_steps": 0
+    }
+  }
+}

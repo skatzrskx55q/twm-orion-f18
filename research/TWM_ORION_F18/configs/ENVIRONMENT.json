@@ -1,0 +1,1 @@
+{"python":"3.13", "packages":["torch","numpy"], "execution":"CPU, torch.set_num_threads(1)","network_required":false,"archive_parent":"upstream_F17.zip","checkpoint_selection":"DEV only","exam_status":"already_opened_after_training"}

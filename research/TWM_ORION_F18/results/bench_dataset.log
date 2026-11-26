@@ -1,0 +1,145 @@
+{
+  "status": "POSTHOC_DESCRIPTIVE_NOT_MODEL_SELECTION",
+  "exam_n": 256,
+  "attention_minus_mean_exact_pp": -4.296875,
+  "bootstrap_95_pp": [
+    -8.984375,
+    0.390625
+  ],
+  "discordant": {
+    "attention_only_correct": 14,
+    "mean_only_correct": 25
+  },
+  "first_errors": {
+    "F16_observed_context": {
+      "n": 16,
+      "first_invalid": 0,
+      "first_valid_wrong": 16,
+      "mean_stop_step": 12.5
+    },
+    "mean_context": {
+      "n": 16,
+      "first_invalid": 1,
+      "first_valid_wrong": 15,
+      "mean_stop_step": 12.0625
+    },
+    "query_attention": {
+      "n": 16,
+      "first_invalid": 2,
+      "first_valid_wrong": 14,
+      "mean_stop_step": 8.6875
+    }
+  }
+}
+PAIR 0 attempt 9 sec 0.39
+PAIR 1 attempt 4 sec 0.33
+PAIR 2 attempt 6 sec 0.43
+PAIR 3 attempt 13 sec 0.35
+PAIR 4 attempt 1 sec 0.24
+PAIR 5 attempt 1 sec 0.23
+PAIR 6 attempt 2 sec 0.23
+PAIR 7 attempt 3 sec 0.62
+PAIR 8 attempt 6 sec 0.28
+PAIR 9 attempt 2 sec 0.45
+PAIR 10 attempt 3 sec 0.33
+PAIR 11 attempt 8 sec 0.31
+PAIR 12 attempt 4 sec 0.6
+PAIR 13 attempt 2 sec 0.28
+PAIR 14 attempt 1 sec 0.36
+PAIR 15 attempt 1 sec 0.33
+PAIR 16 attempt 6 sec 0.26
+PAIR 17 attempt 1 sec 0.28
+PAIR 18 attempt 2 sec 0.24
+PAIR 19 attempt 8 sec 0.26
+PAIR 20 attempt 1 sec 0.22
+PAIR 21 attempt 1 sec 0.2
+PAIR 22 attempt 1 sec 0.35
+PAIR 23 attempt 1 sec 0.24
+PAIR 24 attempt 6 sec 0.24
+PAIR 25 attempt 2 sec 0.22
+PAIR 26 attempt 1 sec 0.29
+PAIR 27 attempt 3 sec 0.35
+PAIR 28 attempt 1 sec 0.23
+PAIR 29 attempt 1 sec 0.23
+PAIR 30 attempt 5 sec 0.27
+PAIR 31 attempt 9 sec 0.39
+PAIR 32 attempt 5 sec 0.21
+PAIR 33 attempt 4 sec 0.24
+PAIR 34 attempt 3 sec 0.21
+PAIR 35 attempt 1 sec 0.35
+PAIR 36 attempt 2 sec 0.32
+PAIR 37 attempt 3 sec 0.28
+PAIR 38 attempt 6 sec 0.39
+PAIR 39 attempt 2 sec 0.44
+PAIR 40 attempt 6 sec 0.28
+PAIR 41 attempt 4 sec 0.26
+PAIR 42 attempt 2 sec 0.29
+PAIR 43 attempt 5 sec 0.24
+PAIR 44 attempt 3 sec 0.24
+PAIR 45 attempt 2 sec 0.33
+PAIR 46 attempt 4 sec 0.23
+PAIR 47 attempt 5 sec 0.27
+PAIR 48 attempt 8 sec 0.25
+PAIR 49 attempt 1 sec 0.27
+PAIR 50 attempt 4 sec 0.21
+PAIR 51 attempt 2 sec 0.24
+PAIR 52 attempt 3 sec 0.26
+PAIR 53 attempt 4 sec 0.23
+PAIR 54 attempt 2 sec 0.24
+PAIR 55 attempt 7 sec 0.25
+PAIR 56 attempt 1 sec 0.86
+PAIR 57 attempt 2 sec 0.41
+PAIR 58 attempt 8 sec 0.9
+PAIR 59 attempt 3 sec 0.5
+PAIR 60 attempt 3 sec 0.53
+PAIR 61 attempt 3 sec 0.22
+PAIR 62 attempt 2 sec 0.21
+PAIR 63 attempt 4 sec 0.24
+PAIR 64 attempt 3 sec 0.22
+PAIR 65 attempt 4 sec 0.26
+PAIR 66 attempt 1 sec 0.21
+PAIR 67 attempt 2 sec 0.23
+PAIR 68 attempt 1 sec 0.22
+PAIR 69 attempt 11 sec 0.25
+PAIR 70 attempt 1 sec 0.2
+PAIR 71 attempt 1 sec 0.23
+PAIR 72 attempt 2 sec 0.27
+PAIR 73 attempt 7 sec 0.36
+PAIR 74 attempt 1 sec 0.25
+PAIR 75 attempt 10 sec 0.32
+PAIR 76 attempt 3 sec 0.65
+PAIR 77 attempt 2 sec 0.28
+PAIR 78 attempt 3 sec 0.25
+PAIR 79 attempt 9 sec 0.28
+PAIR 80 attempt 3 sec 2.72
+PAIR 81 attempt 2 sec 3.59
+PAIR 82 attempt 1 sec 2.22
+PAIR 83 attempt 4 sec 0.49
+PAIR 84 attempt 2 sec 1.28
+PAIR 85 attempt 2 sec 1.21
+PAIR 86 attempt 1 sec 0.94
+PAIR 87 attempt 1 sec 0.83
+PAIR 88 attempt 2 sec 0.53
+PAIR 89 attempt 7 sec 0.51
+PAIR 90 attempt 2 sec 0.31
+PAIR 91 attempt 3 sec 0.32
+PAIR 92 attempt 12 sec 0.33
+PAIR 93 attempt 1 sec 0.24
+PAIR 94 attempt 3 sec 0.34
+PAIR 95 attempt 2 sec 0.27
+PAIR 96 attempt 2 sec 0.36
+PAIR 97 attempt 9 sec 0.23
+PAIR 98 attempt 4 sec 0.29
+PAIR 99 attempt 1 sec 0.25
+PAIR 100 attempt 1 sec 0.22
+PAIR 101 attempt 2 sec 0.31
+PAIR 102 attempt 2 sec 0.62
+PAIR 103 attempt 2 sec 0.22
+PAIR 104 attempt 1 sec 0.21
+PAIR 105 attempt 2 sec 0.34
+PAIR 106 attempt 1 sec 0.25
+PAIR 107 attempt 1 sec 0.27
+PAIR 108 attempt 2 sec 0.97
+PAIR 109 attempt 7 sec 1.34
+PAIR 110 attempt 1 sec 0.77
+PAIR 111 attempt 4 sec 0.81

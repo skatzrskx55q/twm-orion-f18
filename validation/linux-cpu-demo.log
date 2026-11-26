@@ -1,0 +1,36 @@
+Working directory: <temporary-tree>/research/TWM_ORION_F18
+Command: ['<python-env>/bin/python', 'code/orion_f18.py', 'tests']
+{
+  "status": "POSTHOC_DESCRIPTIVE_NOT_MODEL_SELECTION",
+  "exam_n": 256,
+  "attention_minus_mean_exact_pp": -4.296875,
+  "bootstrap_95_pp": [
+    -8.984375,
+    0.390625
+  ],
+  "discordant": {
+    "attention_only_correct": 14,
+    "mean_only_correct": 25
+  },
+  "first_errors": {
+    "F16_observed_context": {
+      "n": 16,
+      "first_invalid": 0,
+      "first_valid_wrong": 16,
+      "mean_stop_step": 12.5
+    },
+    "mean_context": {
+      "n": 16,
+      "first_invalid": 1,
+      "first_valid_wrong": 15,
+      "mean_stop_step": 12.0625
+    },
+    "query_attention": {
+      "n": 16,
+      "first_invalid": 2,
+      "first_valid_wrong": 14,
+      "mean_stop_step": 8.6875
+    }
+  }
+}
+TESTS PASSED: pair informative, same query, no oracle in model, mask/support permutation invariance

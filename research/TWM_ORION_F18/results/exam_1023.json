@@ -1,0 +1,2331 @@
+{
+  "protocol_sha256": "031a0416c26387b70e6661c80b6ff905d822c851c1c2ea7f7209a4eeda543a28",
+  "parent_seed": 823,
+  "model_seed": 1023,
+  "metrics": {
+    "F17_query_attention": {
+      "mask_exact": 60,
+      "state_exact": 60,
+      "invalid": 16,
+      "n": 96
+    },
+    "ce_control": {
+      "mask_exact": 62,
+      "state_exact": 62,
+      "invalid": 17,
+      "n": 96
+    },
+    "paired_swap": {
+      "mask_exact": 48,
+      "state_exact": 48,
+      "invalid": 26,
+      "n": 96
+    }
+  },
+  "rows": [
+    {
+      "ws": 1052303069,
+      "truth_diagnostic": 8,
+      "models": {
+        "F17_query_attention": {
+          "pred": 8,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "ce_control": {
+          "pred": 8,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "paired_swap": {
+          "pred": 8,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        }
+      }
+    },
+    {
+      "ws": 1052314882,
+      "truth_diagnostic": 0,
+      "models": {
+        "F17_query_attention": {
+          "pred": 4,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": true
+        },
+        "ce_control": {
+          "pred": 0,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "paired_swap": {
+          "pred": 4,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": true
+        }
+      }
+    },
+    {
+      "ws": 1052326695,
+      "truth_diagnostic": 1,
+      "models": {
+        "F17_query_attention": {
+          "pred": 13,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": true
+        },
+        "ce_control": {
+          "pred": 13,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": true
+        },
+        "paired_swap": {
+          "pred": 13,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": true
+        }
+      }
+    },
+    {
+      "ws": 1052338508,
+      "truth_diagnostic": 0,
+      "models": {
+        "F17_query_attention": {
+          "pred": 0,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "ce_control": {
+          "pred": 0,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "paired_swap": {
+          "pred": 14,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": true
+        }
+      }
+    },
+    {
+      "ws": 1052350321,
+      "truth_diagnostic": 3,
+      "models": {
+        "F17_query_attention": {
+          "pred": 3,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "ce_control": {
+          "pred": 3,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "paired_swap": {
+          "pred": 3,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        }
+      }
+    },
+    {
+      "ws": 1052362134,
+      "truth_diagnostic": 1,
+      "models": {
+        "F17_query_attention": {
+          "pred": 1,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "ce_control": {
+          "pred": 9,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": true
+        },
+        "paired_swap": {
+          "pred": 9,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": true
+        }
+      }
+    },
+    {
+      "ws": 1052373947,
+      "truth_diagnostic": 12,
+      "models": {
+        "F17_query_attention": {
+          "pred": 12,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "ce_control": {
+          "pred": 12,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "paired_swap": {
+          "pred": 9,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": true
+        }
+      }
+    },
+    {
+      "ws": 1052385760,
+      "truth_diagnostic": 7,
+      "models": {
+        "F17_query_attention": {
+          "pred": 7,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "ce_control": {
+          "pred": 7,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "paired_swap": {
+          "pred": 7,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        }
+      }
+    },
+    {
+      "ws": 1052397573,
+      "truth_diagnostic": 10,
+      "models": {
+        "F17_query_attention": {
+          "pred": 10,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "ce_control": {
+          "pred": 10,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "paired_swap": {
+          "pred": 10,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        }
+      }
+    },
+    {
+      "ws": 1052409386,
+      "truth_diagnostic": 13,
+      "models": {
+        "F17_query_attention": {
+          "pred": 10,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": false
+        },
+        "ce_control": {
+          "pred": 10,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": false
+        },
+        "paired_swap": {
+          "pred": 10,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": false
+        }
+      }
+    },
+    {
+      "ws": 1052421199,
+      "truth_diagnostic": 1,
+      "models": {
+        "F17_query_attention": {
+          "pred": 5,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": true
+        },
+        "ce_control": {
+          "pred": 5,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": true
+        },
+        "paired_swap": {
+          "pred": 5,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": true
+        }
+      }
+    },
+    {
+      "ws": 1052433012,
+      "truth_diagnostic": 5,
+      "models": {
+        "F17_query_attention": {
+          "pred": 1,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": false
+        },
+        "ce_control": {
+          "pred": 1,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": false
+        },
+        "paired_swap": {
+          "pred": 5,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        }
+      }
+    },
+    {
+      "ws": 1052444825,
+      "truth_diagnostic": 9,
+      "models": {
+        "F17_query_attention": {
+          "pred": 9,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "ce_control": {
+          "pred": 9,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "paired_swap": {
+          "pred": 9,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        }
+      }
+    },
+    {
+      "ws": 1052456638,
+      "truth_diagnostic": 10,
+      "models": {
+        "F17_query_attention": {
+          "pred": 8,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": false
+        },
+        "ce_control": {
+          "pred": 8,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": false
+        },
+        "paired_swap": {
+          "pred": 10,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        }
+      }
+    },
+    {
+      "ws": 1052468451,
+      "truth_diagnostic": 0,
+      "models": {
+        "F17_query_attention": {
+          "pred": 8,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": true
+        },
+        "ce_control": {
+          "pred": 1,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": true
+        },
+        "paired_swap": {
+          "pred": 1,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": true
+        }
+      }
+    },
+    {
+      "ws": 1052480264,
+      "truth_diagnostic": 0,
+      "models": {
+        "F17_query_attention": {
+          "pred": 2,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": true
+        },
+        "ce_control": {
+          "pred": 2,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": true
+        },
+        "paired_swap": {
+          "pred": 6,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": true
+        }
+      }
+    },
+    {
+      "ws": 1052492077,
+      "truth_diagnostic": 9,
+      "models": {
+        "F17_query_attention": {
+          "pred": 9,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "ce_control": {
+          "pred": 9,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "paired_swap": {
+          "pred": 11,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": false
+        }
+      }
+    },
+    {
+      "ws": 1052503890,
+      "truth_diagnostic": 8,
+      "models": {
+        "F17_query_attention": {
+          "pred": 15,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": true
+        },
+        "ce_control": {
+          "pred": 11,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": true
+        },
+        "paired_swap": {
+          "pred": 11,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": true
+        }
+      }
+    },
+    {
+      "ws": 1052515703,
+      "truth_diagnostic": 8,
+      "models": {
+        "F17_query_attention": {
+          "pred": 8,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "ce_control": {
+          "pred": 8,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "paired_swap": {
+          "pred": 8,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        }
+      }
+    },
+    {
+      "ws": 1052527516,
+      "truth_diagnostic": 9,
+      "models": {
+        "F17_query_attention": {
+          "pred": 9,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "ce_control": {
+          "pred": 9,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "paired_swap": {
+          "pred": 9,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        }
+      }
+    },
+    {
+      "ws": 1052539329,
+      "truth_diagnostic": 8,
+      "models": {
+        "F17_query_attention": {
+          "pred": 6,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": true
+        },
+        "ce_control": {
+          "pred": 8,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "paired_swap": {
+          "pred": 3,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": true
+        }
+      }
+    },
+    {
+      "ws": 1052551142,
+      "truth_diagnostic": 5,
+      "models": {
+        "F17_query_attention": {
+          "pred": 5,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "ce_control": {
+          "pred": 5,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "paired_swap": {
+          "pred": 5,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        }
+      }
+    },
+    {
+      "ws": 1052562955,
+      "truth_diagnostic": 2,
+      "models": {
+        "F17_query_attention": {
+          "pred": 2,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "ce_control": {
+          "pred": 2,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "paired_swap": {
+          "pred": 2,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        }
+      }
+    },
+    {
+      "ws": 1052574768,
+      "truth_diagnostic": 8,
+      "models": {
+        "F17_query_attention": {
+          "pred": 8,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "ce_control": {
+          "pred": 8,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "paired_swap": {
+          "pred": 8,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        }
+      }
+    },
+    {
+      "ws": 1052586581,
+      "truth_diagnostic": 5,
+      "models": {
+        "F17_query_attention": {
+          "pred": 9,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": false
+        },
+        "ce_control": {
+          "pred": 1,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": false
+        },
+        "paired_swap": {
+          "pred": 6,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": true
+        }
+      }
+    },
+    {
+      "ws": 1052598394,
+      "truth_diagnostic": 4,
+      "models": {
+        "F17_query_attention": {
+          "pred": 0,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": false
+        },
+        "ce_control": {
+          "pred": 4,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "paired_swap": {
+          "pred": 4,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        }
+      }
+    },
+    {
+      "ws": 1052610207,
+      "truth_diagnostic": 10,
+      "models": {
+        "F17_query_attention": {
+          "pred": 10,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "ce_control": {
+          "pred": 10,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "paired_swap": {
+          "pred": 10,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        }
+      }
+    },
+    {
+      "ws": 1052622020,
+      "truth_diagnostic": 8,
+      "models": {
+        "F17_query_attention": {
+          "pred": 8,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "ce_control": {
+          "pred": 0,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": false
+        },
+        "paired_swap": {
+          "pred": 0,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": false
+        }
+      }
+    },
+    {
+      "ws": 1052633833,
+      "truth_diagnostic": 9,
+      "models": {
+        "F17_query_attention": {
+          "pred": 9,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "ce_control": {
+          "pred": 9,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "paired_swap": {
+          "pred": 9,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        }
+      }
+    },
+    {
+      "ws": 1052645646,
+      "truth_diagnostic": 10,
+      "models": {
+        "F17_query_attention": {
+          "pred": 10,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "ce_control": {
+          "pred": 10,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "paired_swap": {
+          "pred": 10,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        }
+      }
+    },
+    {
+      "ws": 1052657459,
+      "truth_diagnostic": 8,
+      "models": {
+        "F17_query_attention": {
+          "pred": 2,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": true
+        },
+        "ce_control": {
+          "pred": 2,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": true
+        },
+        "paired_swap": {
+          "pred": 2,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": true
+        }
+      }
+    },
+    {
+      "ws": 1052669272,
+      "truth_diagnostic": 13,
+      "models": {
+        "F17_query_attention": {
+          "pred": 13,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "ce_control": {
+          "pred": 13,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "paired_swap": {
+          "pred": 13,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        }
+      }
+    },
+    {
+      "ws": 1052681085,
+      "truth_diagnostic": 1,
+      "models": {
+        "F17_query_attention": {
+          "pred": 1,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "ce_control": {
+          "pred": 1,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "paired_swap": {
+          "pred": 1,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        }
+      }
+    },
+    {
+      "ws": 1052692898,
+      "truth_diagnostic": 5,
+      "models": {
+        "F17_query_attention": {
+          "pred": 5,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "ce_control": {
+          "pred": 5,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "paired_swap": {
+          "pred": 5,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        }
+      }
+    },
+    {
+      "ws": 1052704711,
+      "truth_diagnostic": 0,
+      "models": {
+        "F17_query_attention": {
+          "pred": 1,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": true
+        },
+        "ce_control": {
+          "pred": 1,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": true
+        },
+        "paired_swap": {
+          "pred": 1,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": true
+        }
+      }
+    },
+    {
+      "ws": 1052716524,
+      "truth_diagnostic": 1,
+      "models": {
+        "F17_query_attention": {
+          "pred": 1,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "ce_control": {
+          "pred": 1,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "paired_swap": {
+          "pred": 1,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        }
+      }
+    },
+    {
+      "ws": 1052728337,
+      "truth_diagnostic": 3,
+      "models": {
+        "F17_query_attention": {
+          "pred": 3,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "ce_control": {
+          "pred": 3,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "paired_swap": {
+          "pred": 1,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": false
+        }
+      }
+    },
+    {
+      "ws": 1052740150,
+      "truth_diagnostic": 11,
+      "models": {
+        "F17_query_attention": {
+          "pred": 11,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "ce_control": {
+          "pred": 11,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "paired_swap": {
+          "pred": 3,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": false
+        }
+      }
+    },
+    {
+      "ws": 1052751963,
+      "truth_diagnostic": 7,
+      "models": {
+        "F17_query_attention": {
+          "pred": 5,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": false
+        },
+        "ce_control": {
+          "pred": 13,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": true
+        },
+        "paired_swap": {
+          "pred": 9,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": true
+        }
+      }
+    },
+    {
+      "ws": 1052763776,
+      "truth_diagnostic": 5,
+      "models": {
+        "F17_query_attention": {
+          "pred": 5,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "ce_control": {
+          "pred": 5,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "paired_swap": {
+          "pred": 5,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        }
+      }
+    },
+    {
+      "ws": 1052775589,
+      "truth_diagnostic": 12,
+      "models": {
+        "F17_query_attention": {
+          "pred": 12,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "ce_control": {
+          "pred": 12,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "paired_swap": {
+          "pred": 12,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        }
+      }
+    },
+    {
+      "ws": 1052787402,
+      "truth_diagnostic": 2,
+      "models": {
+        "F17_query_attention": {
+          "pred": 2,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "ce_control": {
+          "pred": 2,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "paired_swap": {
+          "pred": 10,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": true
+        }
+      }
+    },
+    {
+      "ws": 1052799215,
+      "truth_diagnostic": 7,
+      "models": {
+        "F17_query_attention": {
+          "pred": 7,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "ce_control": {
+          "pred": 7,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "paired_swap": {
+          "pred": 7,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        }
+      }
+    },
+    {
+      "ws": 1052811028,
+      "truth_diagnostic": 13,
+      "models": {
+        "F17_query_attention": {
+          "pred": 10,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": false
+        },
+        "ce_control": {
+          "pred": 8,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": false
+        },
+        "paired_swap": {
+          "pred": 9,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": false
+        }
+      }
+    },
+    {
+      "ws": 1052822841,
+      "truth_diagnostic": 4,
+      "models": {
+        "F17_query_attention": {
+          "pred": 4,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "ce_control": {
+          "pred": 4,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "paired_swap": {
+          "pred": 6,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": true
+        }
+      }
+    },
+    {
+      "ws": 1052834654,
+      "truth_diagnostic": 1,
+      "models": {
+        "F17_query_attention": {
+          "pred": 0,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": false
+        },
+        "ce_control": {
+          "pred": 1,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "paired_swap": {
+          "pred": 9,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": false
+        }
+      }
+    },
+    {
+      "ws": 1052846467,
+      "truth_diagnostic": 10,
+      "models": {
+        "F17_query_attention": {
+          "pred": 2,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": false
+        },
+        "ce_control": {
+          "pred": 2,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": false
+        },
+        "paired_swap": {
+          "pred": 14,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": true
+        }
+      }
+    },
+    {
+      "ws": 1052858280,
+      "truth_diagnostic": 14,
+      "models": {
+        "F17_query_attention": {
+          "pred": 14,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "ce_control": {
+          "pred": 14,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "paired_swap": {
+          "pred": 14,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        }
+      }
+    },
+    {
+      "ws": 1052870093,
+      "truth_diagnostic": 15,
+      "models": {
+        "F17_query_attention": {
+          "pred": 3,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": false
+        },
+        "ce_control": {
+          "pred": 3,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": false
+        },
+        "paired_swap": {
+          "pred": 3,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": false
+        }
+      }
+    },
+    {
+      "ws": 1052881906,
+      "truth_diagnostic": 0,
+      "models": {
+        "F17_query_attention": {
+          "pred": 0,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "ce_control": {
+          "pred": 0,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "paired_swap": {
+          "pred": 0,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        }
+      }
+    },
+    {
+      "ws": 1052893719,
+      "truth_diagnostic": 0,
+      "models": {
+        "F17_query_attention": {
+          "pred": 9,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": true
+        },
+        "ce_control": {
+          "pred": 8,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": true
+        },
+        "paired_swap": {
+          "pred": 10,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": true
+        }
+      }
+    },
+    {
+      "ws": 1052905532,
+      "truth_diagnostic": 6,
+      "models": {
+        "F17_query_attention": {
+          "pred": 4,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": false
+        },
+        "ce_control": {
+          "pred": 6,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "paired_swap": {
+          "pred": 2,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": false
+        }
+      }
+    },
+    {
+      "ws": 1052917345,
+      "truth_diagnostic": 7,
+      "models": {
+        "F17_query_attention": {
+          "pred": 7,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "ce_control": {
+          "pred": 7,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "paired_swap": {
+          "pred": 1,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": false
+        }
+      }
+    },
+    {
+      "ws": 1052929158,
+      "truth_diagnostic": 10,
+      "models": {
+        "F17_query_attention": {
+          "pred": 10,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "ce_control": {
+          "pred": 10,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "paired_swap": {
+          "pred": 10,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        }
+      }
+    },
+    {
+      "ws": 1052940971,
+      "truth_diagnostic": 13,
+      "models": {
+        "F17_query_attention": {
+          "pred": 12,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": false
+        },
+        "ce_control": {
+          "pred": 13,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "paired_swap": {
+          "pred": 13,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        }
+      }
+    },
+    {
+      "ws": 1052952784,
+      "truth_diagnostic": 13,
+      "models": {
+        "F17_query_attention": {
+          "pred": 13,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "ce_control": {
+          "pred": 13,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "paired_swap": {
+          "pred": 5,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": false
+        }
+      }
+    },
+    {
+      "ws": 1052964597,
+      "truth_diagnostic": 9,
+      "models": {
+        "F17_query_attention": {
+          "pred": 4,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": false
+        },
+        "ce_control": {
+          "pred": 4,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": false
+        },
+        "paired_swap": {
+          "pred": 8,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": false
+        }
+      }
+    },
+    {
+      "ws": 1052976410,
+      "truth_diagnostic": 5,
+      "models": {
+        "F17_query_attention": {
+          "pred": 5,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "ce_control": {
+          "pred": 4,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": false
+        },
+        "paired_swap": {
+          "pred": 5,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        }
+      }
+    },
+    {
+      "ws": 1052988223,
+      "truth_diagnostic": 4,
+      "models": {
+        "F17_query_attention": {
+          "pred": 4,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "ce_control": {
+          "pred": 5,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": true
+        },
+        "paired_swap": {
+          "pred": 6,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": true
+        }
+      }
+    },
+    {
+      "ws": 1053000036,
+      "truth_diagnostic": 0,
+      "models": {
+        "F17_query_attention": {
+          "pred": 4,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": true
+        },
+        "ce_control": {
+          "pred": 4,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": true
+        },
+        "paired_swap": {
+          "pred": 4,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": true
+        }
+      }
+    },
+    {
+      "ws": 1053011849,
+      "truth_diagnostic": 11,
+      "models": {
+        "F17_query_attention": {
+          "pred": 11,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "ce_control": {
+          "pred": 11,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "paired_swap": {
+          "pred": 11,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        }
+      }
+    },
+    {
+      "ws": 1053023662,
+      "truth_diagnostic": 1,
+      "models": {
+        "F17_query_attention": {
+          "pred": 1,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "ce_control": {
+          "pred": 1,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "paired_swap": {
+          "pred": 1,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        }
+      }
+    },
+    {
+      "ws": 1053035475,
+      "truth_diagnostic": 11,
+      "models": {
+        "F17_query_attention": {
+          "pred": 3,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": false
+        },
+        "ce_control": {
+          "pred": 3,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": false
+        },
+        "paired_swap": {
+          "pred": 3,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": false
+        }
+      }
+    },
+    {
+      "ws": 1053047288,
+      "truth_diagnostic": 12,
+      "models": {
+        "F17_query_attention": {
+          "pred": 13,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": true
+        },
+        "ce_control": {
+          "pred": 13,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": true
+        },
+        "paired_swap": {
+          "pred": 13,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": true
+        }
+      }
+    },
+    {
+      "ws": 1053059101,
+      "truth_diagnostic": 7,
+      "models": {
+        "F17_query_attention": {
+          "pred": 7,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "ce_control": {
+          "pred": 7,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "paired_swap": {
+          "pred": 7,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        }
+      }
+    },
+    {
+      "ws": 1053070914,
+      "truth_diagnostic": 8,
+      "models": {
+        "F17_query_attention": {
+          "pred": 8,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "ce_control": {
+          "pred": 8,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "paired_swap": {
+          "pred": 8,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        }
+      }
+    },
+    {
+      "ws": 1053082727,
+      "truth_diagnostic": 3,
+      "models": {
+        "F17_query_attention": {
+          "pred": 3,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "ce_control": {
+          "pred": 3,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "paired_swap": {
+          "pred": 3,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        }
+      }
+    },
+    {
+      "ws": 1053094540,
+      "truth_diagnostic": 8,
+      "models": {
+        "F17_query_attention": {
+          "pred": 8,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "ce_control": {
+          "pred": 8,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "paired_swap": {
+          "pred": 1,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": false
+        }
+      }
+    },
+    {
+      "ws": 1053106353,
+      "truth_diagnostic": 6,
+      "models": {
+        "F17_query_attention": {
+          "pred": 2,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": false
+        },
+        "ce_control": {
+          "pred": 2,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": false
+        },
+        "paired_swap": {
+          "pred": 2,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": false
+        }
+      }
+    },
+    {
+      "ws": 1053118166,
+      "truth_diagnostic": 10,
+      "models": {
+        "F17_query_attention": {
+          "pred": 2,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": false
+        },
+        "ce_control": {
+          "pred": 10,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "paired_swap": {
+          "pred": 10,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        }
+      }
+    },
+    {
+      "ws": 1053129979,
+      "truth_diagnostic": 11,
+      "models": {
+        "F17_query_attention": {
+          "pred": 11,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "ce_control": {
+          "pred": 11,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "paired_swap": {
+          "pred": 11,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        }
+      }
+    },
+    {
+      "ws": 1053141792,
+      "truth_diagnostic": 12,
+      "models": {
+        "F17_query_attention": {
+          "pred": 12,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "ce_control": {
+          "pred": 12,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "paired_swap": {
+          "pred": 12,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        }
+      }
+    },
+    {
+      "ws": 1053153605,
+      "truth_diagnostic": 0,
+      "models": {
+        "F17_query_attention": {
+          "pred": 0,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "ce_control": {
+          "pred": 0,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "paired_swap": {
+          "pred": 4,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": true
+        }
+      }
+    },
+    {
+      "ws": 1053165418,
+      "truth_diagnostic": 12,
+      "models": {
+        "F17_query_attention": {
+          "pred": 12,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "ce_control": {
+          "pred": 14,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": true
+        },
+        "paired_swap": {
+          "pred": 14,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": true
+        }
+      }
+    },
+    {
+      "ws": 1053177231,
+      "truth_diagnostic": 8,
+      "models": {
+        "F17_query_attention": {
+          "pred": 8,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "ce_control": {
+          "pred": 8,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "paired_swap": {
+          "pred": 8,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        }
+      }
+    },
+    {
+      "ws": 1053189044,
+      "truth_diagnostic": 14,
+      "models": {
+        "F17_query_attention": {
+          "pred": 14,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "ce_control": {
+          "pred": 14,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "paired_swap": {
+          "pred": 10,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": false
+        }
+      }
+    },
+    {
+      "ws": 1053200857,
+      "truth_diagnostic": 7,
+      "models": {
+        "F17_query_attention": {
+          "pred": 7,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "ce_control": {
+          "pred": 11,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": false
+        },
+        "paired_swap": {
+          "pred": 11,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": false
+        }
+      }
+    },
+    {
+      "ws": 1053212670,
+      "truth_diagnostic": 5,
+      "models": {
+        "F17_query_attention": {
+          "pred": 5,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "ce_control": {
+          "pred": 5,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "paired_swap": {
+          "pred": 5,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        }
+      }
+    },
+    {
+      "ws": 1053224483,
+      "truth_diagnostic": 1,
+      "models": {
+        "F17_query_attention": {
+          "pred": 1,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "ce_control": {
+          "pred": 1,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "paired_swap": {
+          "pred": 1,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        }
+      }
+    },
+    {
+      "ws": 1053236296,
+      "truth_diagnostic": 7,
+      "models": {
+        "F17_query_attention": {
+          "pred": 6,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": false
+        },
+        "ce_control": {
+          "pred": 5,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": false
+        },
+        "paired_swap": {
+          "pred": 5,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": false
+        }
+      }
+    },
+    {
+      "ws": 1053248109,
+      "truth_diagnostic": 0,
+      "models": {
+        "F17_query_attention": {
+          "pred": 2,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": true
+        },
+        "ce_control": {
+          "pred": 2,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": true
+        },
+        "paired_swap": {
+          "pred": 0,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        }
+      }
+    },
+    {
+      "ws": 1053259922,
+      "truth_diagnostic": 0,
+      "models": {
+        "F17_query_attention": {
+          "pred": 8,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": true
+        },
+        "ce_control": {
+          "pred": 0,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "paired_swap": {
+          "pred": 8,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": true
+        }
+      }
+    },
+    {
+      "ws": 1053271735,
+      "truth_diagnostic": 11,
+      "models": {
+        "F17_query_attention": {
+          "pred": 3,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": false
+        },
+        "ce_control": {
+          "pred": 11,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "paired_swap": {
+          "pred": 11,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        }
+      }
+    },
+    {
+      "ws": 1053283548,
+      "truth_diagnostic": 10,
+      "models": {
+        "F17_query_attention": {
+          "pred": 10,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "ce_control": {
+          "pred": 10,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "paired_swap": {
+          "pred": 10,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        }
+      }
+    },
+    {
+      "ws": 1053295361,
+      "truth_diagnostic": 9,
+      "models": {
+        "F17_query_attention": {
+          "pred": 9,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "ce_control": {
+          "pred": 9,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "paired_swap": {
+          "pred": 5,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": false
+        }
+      }
+    },
+    {
+      "ws": 1053307174,
+      "truth_diagnostic": 3,
+      "models": {
+        "F17_query_attention": {
+          "pred": 3,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "ce_control": {
+          "pred": 3,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "paired_swap": {
+          "pred": 3,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        }
+      }
+    },
+    {
+      "ws": 1053318987,
+      "truth_diagnostic": 7,
+      "models": {
+        "F17_query_attention": {
+          "pred": 15,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": true
+        },
+        "ce_control": {
+          "pred": 15,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": true
+        },
+        "paired_swap": {
+          "pred": 15,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": true
+        }
+      }
+    },
+    {
+      "ws": 1053330800,
+      "truth_diagnostic": 14,
+      "models": {
+        "F17_query_attention": {
+          "pred": 2,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": false
+        },
+        "ce_control": {
+          "pred": 6,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": false
+        },
+        "paired_swap": {
+          "pred": 6,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": false
+        }
+      }
+    },
+    {
+      "ws": 1053342613,
+      "truth_diagnostic": 9,
+      "models": {
+        "F17_query_attention": {
+          "pred": 9,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "ce_control": {
+          "pred": 9,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "paired_swap": {
+          "pred": 9,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        }
+      }
+    },
+    {
+      "ws": 1053354426,
+      "truth_diagnostic": 5,
+      "models": {
+        "F17_query_attention": {
+          "pred": 5,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "ce_control": {
+          "pred": 6,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": false
+        },
+        "paired_swap": {
+          "pred": 5,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        }
+      }
+    },
+    {
+      "ws": 1053366239,
+      "truth_diagnostic": 8,
+      "models": {
+        "F17_query_attention": {
+          "pred": 8,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "ce_control": {
+          "pred": 8,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "paired_swap": {
+          "pred": 8,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        }
+      }
+    },
+    {
+      "ws": 1053378052,
+      "truth_diagnostic": 6,
+      "models": {
+        "F17_query_attention": {
+          "pred": 6,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "ce_control": {
+          "pred": 6,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "paired_swap": {
+          "pred": 6,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        }
+      }
+    },
+    {
+      "ws": 1053389865,
+      "truth_diagnostic": 14,
+      "models": {
+        "F17_query_attention": {
+          "pred": 14,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "ce_control": {
+          "pred": 12,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": false
+        },
+        "paired_swap": {
+          "pred": 12,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": false
+        }
+      }
+    },
+    {
+      "ws": 1053401678,
+      "truth_diagnostic": 14,
+      "models": {
+        "F17_query_attention": {
+          "pred": 10,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": false
+        },
+        "ce_control": {
+          "pred": 14,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "paired_swap": {
+          "pred": 10,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": false
+        }
+      }
+    },
+    {
+      "ws": 1053413491,
+      "truth_diagnostic": 0,
+      "models": {
+        "F17_query_attention": {
+          "pred": 0,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "ce_control": {
+          "pred": 0,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        },
+        "paired_swap": {
+          "pred": 5,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": true
+        }
+      }
+    },
+    {
+      "ws": 1053425304,
+      "truth_diagnostic": 13,
+      "models": {
+        "F17_query_attention": {
+          "pred": 15,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": true
+        },
+        "ce_control": {
+          "pred": 14,
+          "mask_exact": false,
+          "state_exact": false,
+          "invalid": true
+        },
+        "paired_swap": {
+          "pred": 13,
+          "mask_exact": true,
+          "state_exact": true,
+          "invalid": false
+        }
+      }
+    }
+  ]
+}

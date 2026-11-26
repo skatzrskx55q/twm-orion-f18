@@ -1,0 +1,113 @@
+{
+  "parent_seed": 821,
+  "model_seed": 1021,
+  "protocol_sha256": "031a0416c26387b70e6661c80b6ff905d822c851c1c2ea7f7209a4eeda543a28",
+  "train_pairs": 112,
+  "dev_pairs": 40,
+  "train_attempts": 380,
+  "dev_attempts": 135,
+  "arms": {
+    "ce_control": {
+      "step": 60,
+      "selected_dev": {
+        "individual_correct": 32,
+        "n": 80,
+        "both_correct": 0,
+        "pairs": 40,
+        "predictions_different": 0,
+        "ce": 1.6201732158660889,
+        "step": 60
+      },
+      "history": [
+        {
+          "individual_correct": 32,
+          "n": 80,
+          "both_correct": 0,
+          "pairs": 40,
+          "predictions_different": 0,
+          "ce": 1.6201732158660889,
+          "step": 60
+        },
+        {
+          "individual_correct": 32,
+          "n": 80,
+          "both_correct": 0,
+          "pairs": 40,
+          "predictions_different": 0,
+          "ce": 1.657459020614624,
+          "step": 120
+        },
+        {
+          "individual_correct": 30,
+          "n": 80,
+          "both_correct": 0,
+          "pairs": 40,
+          "predictions_different": 1,
+          "ce": 1.7144187688827515,
+          "step": 180
+        },
+        {
+          "individual_correct": 28,
+          "n": 80,
+          "both_correct": 0,
+          "pairs": 40,
+          "predictions_different": 5,
+          "ce": 1.840096116065979,
+          "step": 240
+        }
+      ],
+      "checkpoint_sha256": "8da58a75b848981a0b94f184be14dffce8d496ea21e75cbd66bcea5f80186edf"
+    },
+    "paired_swap": {
+      "step": 60,
+      "selected_dev": {
+        "individual_correct": 32,
+        "n": 80,
+        "both_correct": 0,
+        "pairs": 40,
+        "predictions_different": 0,
+        "ce": 1.620222806930542,
+        "step": 60
+      },
+      "history": [
+        {
+          "individual_correct": 32,
+          "n": 80,
+          "both_correct": 0,
+          "pairs": 40,
+          "predictions_different": 0,
+          "ce": 1.620222806930542,
+          "step": 60
+        },
+        {
+          "individual_correct": 32,
+          "n": 80,
+          "both_correct": 0,
+          "pairs": 40,
+          "predictions_different": 0,
+          "ce": 1.657167673110962,
+          "step": 120
+        },
+        {
+          "individual_correct": 31,
+          "n": 80,
+          "both_correct": 0,
+          "pairs": 40,
+          "predictions_different": 2,
+          "ce": 1.7325048446655273,
+          "step": 180
+        },
+        {
+          "individual_correct": 29,
+          "n": 80,
+          "both_correct": 0,
+          "pairs": 40,
+          "predictions_different": 5,
+          "ce": 2.1785449981689453,
+          "step": 240
+        }
+      ],
+      "checkpoint_sha256": "bf9b2814b49162ccd630355418b780b80271f0fb16665010fd1a41dc14dfcdbf"
+    }
+  }
+}

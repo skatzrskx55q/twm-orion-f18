@@ -1,0 +1,134 @@
+{
+  "project": "TWM ORION",
+  "stage": "F18",
+  "protocol_sha256": "031a0416c26387b70e6661c80b6ff905d822c851c1c2ea7f7209a4eeda543a28",
+  "exam": {
+    "F17_query_attention": {
+      "mask_exact": 127,
+      "state_exact": 127,
+      "invalid": 32,
+      "n": 192
+    },
+    "ce_control": {
+      "mask_exact": 125,
+      "state_exact": 125,
+      "invalid": 32,
+      "n": 192
+    },
+    "paired_swap": {
+      "mask_exact": 111,
+      "state_exact": 111,
+      "invalid": 41,
+      "n": 192
+    }
+  },
+  "paired_exam": {
+    "F17_query_attention": {
+      "individual_correct": 37,
+      "n": 94,
+      "both_correct": 0,
+      "pairs": 47,
+      "predictions_different": 3
+    },
+    "ce_control": {
+      "individual_correct": 38,
+      "n": 94,
+      "both_correct": 0,
+      "pairs": 47,
+      "predictions_different": 0
+    },
+    "paired_swap": {
+      "individual_correct": 36,
+      "n": 94,
+      "both_correct": 1,
+      "pairs": 47,
+      "predictions_different": 5
+    }
+  },
+  "rollout": {
+    "F17_query_attention": {
+      "ood": {
+        "H1": 3,
+        "H4": 1,
+        "H16": 0,
+        "H90": 0,
+        "n": 8,
+        "halts": 8
+      },
+      "familiar": {
+        "H1": 2,
+        "H4": 0,
+        "H16": 0,
+        "H90": 0,
+        "n": 4,
+        "halts": 4
+      },
+      "scrambled": {
+        "H1": 3,
+        "H4": 0,
+        "H16": 0,
+        "H90": 0,
+        "n": 4,
+        "halts": 4
+      }
+    },
+    "ce_control": {
+      "ood": {
+        "H1": 4,
+        "H4": 0,
+        "H16": 0,
+        "H90": 0,
+        "n": 8,
+        "halts": 8
+      },
+      "familiar": {
+        "H1": 1,
+        "H4": 0,
+        "H16": 0,
+        "H90": 0,
+        "n": 4,
+        "halts": 4
+      },
+      "scrambled": {
+        "H1": 3,
+        "H4": 0,
+        "H16": 0,
+        "H90": 0,
+        "n": 4,
+        "halts": 4
+      }
+    },
+    "paired_swap": {
+      "ood": {
+        "H1": 3,
+        "H4": 0,
+        "H16": 0,
+        "H90": 0,
+        "n": 8,
+        "halts": 8
+      },
+      "familiar": {
+        "H1": 1,
+        "H4": 0,
+        "H16": 0,
+        "H90": 0,
+        "n": 4,
+        "halts": 4
+      },
+      "scrambled": {
+        "H1": 3,
+        "H4": 0,
+        "H16": 0,
+        "H90": 0,
+        "n": 4,
+        "halts": 4
+      }
+    }
+  },
+  "gate": {
+    "OOD_H90_gain": false,
+    "no_familiar_H4_regression": true,
+    "unfiltered_exam_state_gain": false
+  },
+  "decision": "REJECT_NO_SYSTEM_GAIN"
+}

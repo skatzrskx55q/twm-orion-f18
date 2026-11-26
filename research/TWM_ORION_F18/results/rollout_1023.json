@@ -1,0 +1,2311 @@
+{
+  "model_seed": 1023,
+  "records": [
+    {
+      "ws": 1072303069,
+      "model_seed": 1023,
+      "group": "ood",
+      "hidden_rule_diagnostic": [
+        2,
+        4,
+        1,
+        3
+      ],
+      "models": {
+        "F17_query_attention": {
+          "prefix": 1,
+          "stop_at": 6,
+          "steps": [
+            {
+              "step": 1,
+              "pred": 10,
+              "oracle_mask_diagnostic": 10,
+              "exact": true,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 2,
+              "pred": 3,
+              "oracle_mask_diagnostic": 5,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 3,
+              "pred": 6,
+              "oracle_mask_diagnostic": 14,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 4,
+              "pred": 6,
+              "oracle_mask_diagnostic": 14,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 5,
+              "pred": 6,
+              "oracle_mask_diagnostic": 9,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 6,
+              "pred": 13,
+              "oracle_mask_diagnostic": 10,
+              "exact": false,
+              "invalid": true,
+              "invalid_numeric": true,
+              "opposed_relations": false
+            }
+          ],
+          "H1": 1,
+          "H4": 0,
+          "H16": 0,
+          "H90": 0
+        },
+        "ce_control": {
+          "prefix": 1,
+          "stop_at": 5,
+          "steps": [
+            {
+              "step": 1,
+              "pred": 10,
+              "oracle_mask_diagnostic": 10,
+              "exact": true,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 2,
+              "pred": 3,
+              "oracle_mask_diagnostic": 5,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 3,
+              "pred": 14,
+              "oracle_mask_diagnostic": 14,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 4,
+              "pred": 15,
+              "oracle_mask_diagnostic": 14,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 5,
+              "pred": 6,
+              "oracle_mask_diagnostic": 9,
+              "exact": false,
+              "invalid": true,
+              "invalid_numeric": true,
+              "opposed_relations": false
+            }
+          ],
+          "H1": 1,
+          "H4": 0,
+          "H16": 0,
+          "H90": 0
+        },
+        "paired_swap": {
+          "prefix": 1,
+          "stop_at": 5,
+          "steps": [
+            {
+              "step": 1,
+              "pred": 10,
+              "oracle_mask_diagnostic": 10,
+              "exact": true,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 2,
+              "pred": 3,
+              "oracle_mask_diagnostic": 5,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 3,
+              "pred": 14,
+              "oracle_mask_diagnostic": 14,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 4,
+              "pred": 14,
+              "oracle_mask_diagnostic": 14,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 5,
+              "pred": 6,
+              "oracle_mask_diagnostic": 9,
+              "exact": false,
+              "invalid": true,
+              "invalid_numeric": true,
+              "opposed_relations": false
+            }
+          ],
+          "H1": 1,
+          "H4": 0,
+          "H16": 0,
+          "H90": 0
+        }
+      }
+    },
+    {
+      "ws": 1072305342,
+      "model_seed": 1023,
+      "group": "ood",
+      "hidden_rule_diagnostic": [
+        4,
+        2,
+        3,
+        1
+      ],
+      "models": {
+        "F17_query_attention": {
+          "prefix": 0,
+          "stop_at": 3,
+          "steps": [
+            {
+              "step": 1,
+              "pred": 13,
+              "oracle_mask_diagnostic": 5,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 2,
+              "pred": 15,
+              "oracle_mask_diagnostic": 15,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 3,
+              "pred": 5,
+              "oracle_mask_diagnostic": 4,
+              "exact": false,
+              "invalid": true,
+              "invalid_numeric": true,
+              "opposed_relations": false
+            }
+          ],
+          "H1": 0,
+          "H4": 0,
+          "H16": 0,
+          "H90": 0
+        },
+        "ce_control": {
+          "prefix": 0,
+          "stop_at": 3,
+          "steps": [
+            {
+              "step": 1,
+              "pred": 13,
+              "oracle_mask_diagnostic": 5,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 2,
+              "pred": 15,
+              "oracle_mask_diagnostic": 15,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 3,
+              "pred": 5,
+              "oracle_mask_diagnostic": 4,
+              "exact": false,
+              "invalid": true,
+              "invalid_numeric": true,
+              "opposed_relations": false
+            }
+          ],
+          "H1": 0,
+          "H4": 0,
+          "H16": 0,
+          "H90": 0
+        },
+        "paired_swap": {
+          "prefix": 0,
+          "stop_at": 3,
+          "steps": [
+            {
+              "step": 1,
+              "pred": 13,
+              "oracle_mask_diagnostic": 5,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 2,
+              "pred": 15,
+              "oracle_mask_diagnostic": 15,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 3,
+              "pred": 6,
+              "oracle_mask_diagnostic": 4,
+              "exact": false,
+              "invalid": true,
+              "invalid_numeric": true,
+              "opposed_relations": false
+            }
+          ],
+          "H1": 0,
+          "H4": 0,
+          "H16": 0,
+          "H90": 0
+        }
+      }
+    },
+    {
+      "ws": 1072307615,
+      "model_seed": 1023,
+      "group": "ood",
+      "hidden_rule_diagnostic": [
+        1,
+        4,
+        2,
+        3
+      ],
+      "models": {
+        "F17_query_attention": {
+          "prefix": 0,
+          "stop_at": 14,
+          "steps": [
+            {
+              "step": 1,
+              "pred": 14,
+              "oracle_mask_diagnostic": 13,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 2,
+              "pred": 12,
+              "oracle_mask_diagnostic": 2,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 3,
+              "pred": 14,
+              "oracle_mask_diagnostic": 13,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 4,
+              "pred": 2,
+              "oracle_mask_diagnostic": 2,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 5,
+              "pred": 4,
+              "oracle_mask_diagnostic": 0,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 6,
+              "pred": 4,
+              "oracle_mask_diagnostic": 4,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 7,
+              "pred": 7,
+              "oracle_mask_diagnostic": 7,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 8,
+              "pred": 4,
+              "oracle_mask_diagnostic": 4,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 9,
+              "pred": 0,
+              "oracle_mask_diagnostic": 0,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 10,
+              "pred": 7,
+              "oracle_mask_diagnostic": 7,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 11,
+              "pred": 1,
+              "oracle_mask_diagnostic": 9,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 12,
+              "pred": 5,
+              "oracle_mask_diagnostic": 5,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 13,
+              "pred": 0,
+              "oracle_mask_diagnostic": 9,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 14,
+              "pred": 8,
+              "oracle_mask_diagnostic": 8,
+              "exact": false,
+              "invalid": true,
+              "invalid_numeric": true,
+              "opposed_relations": false
+            }
+          ],
+          "H1": 0,
+          "H4": 0,
+          "H16": 0,
+          "H90": 0
+        },
+        "ce_control": {
+          "prefix": 1,
+          "stop_at": 6,
+          "steps": [
+            {
+              "step": 1,
+              "pred": 13,
+              "oracle_mask_diagnostic": 13,
+              "exact": true,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 2,
+              "pred": 6,
+              "oracle_mask_diagnostic": 2,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 3,
+              "pred": 14,
+              "oracle_mask_diagnostic": 13,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 4,
+              "pred": 2,
+              "oracle_mask_diagnostic": 2,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 5,
+              "pred": 4,
+              "oracle_mask_diagnostic": 0,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 6,
+              "pred": 7,
+              "oracle_mask_diagnostic": 4,
+              "exact": false,
+              "invalid": true,
+              "invalid_numeric": true,
+              "opposed_relations": false
+            }
+          ],
+          "H1": 1,
+          "H4": 0,
+          "H16": 0,
+          "H90": 0
+        },
+        "paired_swap": {
+          "prefix": 0,
+          "stop_at": 4,
+          "steps": [
+            {
+              "step": 1,
+              "pred": 14,
+              "oracle_mask_diagnostic": 13,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 2,
+              "pred": 12,
+              "oracle_mask_diagnostic": 2,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 3,
+              "pred": 14,
+              "oracle_mask_diagnostic": 13,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 4,
+              "pred": 10,
+              "oracle_mask_diagnostic": 2,
+              "exact": false,
+              "invalid": true,
+              "invalid_numeric": true,
+              "opposed_relations": false
+            }
+          ],
+          "H1": 0,
+          "H4": 0,
+          "H16": 0,
+          "H90": 0
+        }
+      }
+    },
+    {
+      "ws": 1072309888,
+      "model_seed": 1023,
+      "group": "ood",
+      "hidden_rule_diagnostic": [
+        1,
+        4,
+        3,
+        2
+      ],
+      "models": {
+        "F17_query_attention": {
+          "prefix": 0,
+          "stop_at": 37,
+          "steps": [
+            {
+              "step": 1,
+              "pred": 7,
+              "oracle_mask_diagnostic": 15,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 2,
+              "pred": 11,
+              "oracle_mask_diagnostic": 15,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 3,
+              "pred": 7,
+              "oracle_mask_diagnostic": 7,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 4,
+              "pred": 8,
+              "oracle_mask_diagnostic": 5,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 5,
+              "pred": 3,
+              "oracle_mask_diagnostic": 2,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 6,
+              "pred": 9,
+              "oracle_mask_diagnostic": 9,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 7,
+              "pred": 11,
+              "oracle_mask_diagnostic": 11,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 8,
+              "pred": 14,
+              "oracle_mask_diagnostic": 13,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 9,
+              "pred": 12,
+              "oracle_mask_diagnostic": 12,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 10,
+              "pred": 12,
+              "oracle_mask_diagnostic": 13,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 11,
+              "pred": 4,
+              "oracle_mask_diagnostic": 12,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 12,
+              "pred": 4,
+              "oracle_mask_diagnostic": 4,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 13,
+              "pred": 14,
+              "oracle_mask_diagnostic": 10,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 14,
+              "pred": 1,
+              "oracle_mask_diagnostic": 0,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 15,
+              "pred": 6,
+              "oracle_mask_diagnostic": 7,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 16,
+              "pred": 9,
+              "oracle_mask_diagnostic": 9,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 17,
+              "pred": 11,
+              "oracle_mask_diagnostic": 11,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 18,
+              "pred": 13,
+              "oracle_mask_diagnostic": 13,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 19,
+              "pred": 9,
+              "oracle_mask_diagnostic": 15,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 20,
+              "pred": 5,
+              "oracle_mask_diagnostic": 5,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 21,
+              "pred": 12,
+              "oracle_mask_diagnostic": 12,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 22,
+              "pred": 14,
+              "oracle_mask_diagnostic": 15,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 23,
+              "pred": 14,
+              "oracle_mask_diagnostic": 9,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 24,
+              "pred": 4,
+              "oracle_mask_diagnostic": 9,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 25,
+              "pred": 9,
+              "oracle_mask_diagnostic": 12,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 26,
+              "pred": 3,
+              "oracle_mask_diagnostic": 3,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 27,
+              "pred": 15,
+              "oracle_mask_diagnostic": 13,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 28,
+              "pred": 3,
+              "oracle_mask_diagnostic": 8,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 29,
+              "pred": 13,
+              "oracle_mask_diagnostic": 13,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 30,
+              "pred": 12,
+              "oracle_mask_diagnostic": 12,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 31,
+              "pred": 8,
+              "oracle_mask_diagnostic": 9,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 32,
+              "pred": 4,
+              "oracle_mask_diagnostic": 13,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 33,
+              "pred": 8,
+              "oracle_mask_diagnostic": 8,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 34,
+              "pred": 1,
+              "oracle_mask_diagnostic": 13,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 35,
+              "pred": 10,
+              "oracle_mask_diagnostic": 10,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 36,
+              "pred": 3,
+              "oracle_mask_diagnostic": 13,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 37,
+              "pred": 11,
+              "oracle_mask_diagnostic": 12,
+              "exact": false,
+              "invalid": true,
+              "invalid_numeric": true,
+              "opposed_relations": false
+            }
+          ],
+          "H1": 0,
+          "H4": 0,
+          "H16": 0,
+          "H90": 0
+        },
+        "ce_control": {
+          "prefix": 0,
+          "stop_at": 11,
+          "steps": [
+            {
+              "step": 1,
+              "pred": 7,
+              "oracle_mask_diagnostic": 15,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 2,
+              "pred": 11,
+              "oracle_mask_diagnostic": 15,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 3,
+              "pred": 7,
+              "oracle_mask_diagnostic": 7,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 4,
+              "pred": 8,
+              "oracle_mask_diagnostic": 5,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 5,
+              "pred": 3,
+              "oracle_mask_diagnostic": 2,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 6,
+              "pred": 9,
+              "oracle_mask_diagnostic": 9,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 7,
+              "pred": 1,
+              "oracle_mask_diagnostic": 11,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 8,
+              "pred": 14,
+              "oracle_mask_diagnostic": 13,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 9,
+              "pred": 12,
+              "oracle_mask_diagnostic": 12,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 10,
+              "pred": 12,
+              "oracle_mask_diagnostic": 13,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 11,
+              "pred": 14,
+              "oracle_mask_diagnostic": 12,
+              "exact": false,
+              "invalid": true,
+              "invalid_numeric": true,
+              "opposed_relations": false
+            }
+          ],
+          "H1": 0,
+          "H4": 0,
+          "H16": 0,
+          "H90": 0
+        },
+        "paired_swap": {
+          "prefix": 0,
+          "stop_at": 11,
+          "steps": [
+            {
+              "step": 1,
+              "pred": 7,
+              "oracle_mask_diagnostic": 15,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 2,
+              "pred": 11,
+              "oracle_mask_diagnostic": 15,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 3,
+              "pred": 7,
+              "oracle_mask_diagnostic": 7,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 4,
+              "pred": 8,
+              "oracle_mask_diagnostic": 5,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 5,
+              "pred": 3,
+              "oracle_mask_diagnostic": 2,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 6,
+              "pred": 9,
+              "oracle_mask_diagnostic": 9,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 7,
+              "pred": 11,
+              "oracle_mask_diagnostic": 11,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 8,
+              "pred": 14,
+              "oracle_mask_diagnostic": 13,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 9,
+              "pred": 12,
+              "oracle_mask_diagnostic": 12,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 10,
+              "pred": 12,
+              "oracle_mask_diagnostic": 13,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 11,
+              "pred": 14,
+              "oracle_mask_diagnostic": 12,
+              "exact": false,
+              "invalid": true,
+              "invalid_numeric": true,
+              "opposed_relations": false
+            }
+          ],
+          "H1": 0,
+          "H4": 0,
+          "H16": 0,
+          "H90": 0
+        }
+      }
+    },
+    {
+      "ws": 1082303069,
+      "model_seed": 1023,
+      "group": "familiar",
+      "hidden_rule_diagnostic": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "models": {
+        "F17_query_attention": {
+          "prefix": 1,
+          "stop_at": 11,
+          "steps": [
+            {
+              "step": 1,
+              "pred": 11,
+              "oracle_mask_diagnostic": 11,
+              "exact": true,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 2,
+              "pred": 10,
+              "oracle_mask_diagnostic": 11,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 3,
+              "pred": 14,
+              "oracle_mask_diagnostic": 14,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 4,
+              "pred": 13,
+              "oracle_mask_diagnostic": 13,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 5,
+              "pred": 4,
+              "oracle_mask_diagnostic": 10,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 6,
+              "pred": 6,
+              "oracle_mask_diagnostic": 6,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 7,
+              "pred": 7,
+              "oracle_mask_diagnostic": 2,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 8,
+              "pred": 1,
+              "oracle_mask_diagnostic": 7,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 9,
+              "pred": 9,
+              "oracle_mask_diagnostic": 3,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 10,
+              "pred": 2,
+              "oracle_mask_diagnostic": 2,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 11,
+              "pred": 15,
+              "oracle_mask_diagnostic": 7,
+              "exact": false,
+              "invalid": true,
+              "invalid_numeric": true,
+              "opposed_relations": false
+            }
+          ],
+          "H1": 1,
+          "H4": 0,
+          "H16": 0,
+          "H90": 0
+        },
+        "ce_control": {
+          "prefix": 1,
+          "stop_at": 9,
+          "steps": [
+            {
+              "step": 1,
+              "pred": 11,
+              "oracle_mask_diagnostic": 11,
+              "exact": true,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 2,
+              "pred": 10,
+              "oracle_mask_diagnostic": 11,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 3,
+              "pred": 14,
+              "oracle_mask_diagnostic": 14,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 4,
+              "pred": 13,
+              "oracle_mask_diagnostic": 13,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 5,
+              "pred": 9,
+              "oracle_mask_diagnostic": 10,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 6,
+              "pred": 14,
+              "oracle_mask_diagnostic": 6,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 7,
+              "pred": 13,
+              "oracle_mask_diagnostic": 2,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 8,
+              "pred": 7,
+              "oracle_mask_diagnostic": 7,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 9,
+              "pred": 10,
+              "oracle_mask_diagnostic": 3,
+              "exact": false,
+              "invalid": true,
+              "invalid_numeric": true,
+              "opposed_relations": false
+            }
+          ],
+          "H1": 1,
+          "H4": 0,
+          "H16": 0,
+          "H90": 0
+        },
+        "paired_swap": {
+          "prefix": 1,
+          "stop_at": 10,
+          "steps": [
+            {
+              "step": 1,
+              "pred": 11,
+              "oracle_mask_diagnostic": 11,
+              "exact": true,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 2,
+              "pred": 10,
+              "oracle_mask_diagnostic": 11,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 3,
+              "pred": 14,
+              "oracle_mask_diagnostic": 14,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 4,
+              "pred": 13,
+              "oracle_mask_diagnostic": 13,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 5,
+              "pred": 9,
+              "oracle_mask_diagnostic": 10,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 6,
+              "pred": 14,
+              "oracle_mask_diagnostic": 6,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 7,
+              "pred": 13,
+              "oracle_mask_diagnostic": 2,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 8,
+              "pred": 7,
+              "oracle_mask_diagnostic": 7,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 9,
+              "pred": 2,
+              "oracle_mask_diagnostic": 3,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 10,
+              "pred": 12,
+              "oracle_mask_diagnostic": 2,
+              "exact": false,
+              "invalid": true,
+              "invalid_numeric": true,
+              "opposed_relations": false
+            }
+          ],
+          "H1": 1,
+          "H4": 0,
+          "H16": 0,
+          "H90": 0
+        }
+      }
+    },
+    {
+      "ws": 1082305342,
+      "model_seed": 1023,
+      "group": "familiar",
+      "hidden_rule_diagnostic": [
+        3,
+        2,
+        1,
+        4
+      ],
+      "models": {
+        "F17_query_attention": {
+          "prefix": 0,
+          "stop_at": 28,
+          "steps": [
+            {
+              "step": 1,
+              "pred": 14,
+              "oracle_mask_diagnostic": 11,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 2,
+              "pred": 2,
+              "oracle_mask_diagnostic": 10,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 3,
+              "pred": 2,
+              "oracle_mask_diagnostic": 2,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 4,
+              "pred": 10,
+              "oracle_mask_diagnostic": 6,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 5,
+              "pred": 2,
+              "oracle_mask_diagnostic": 0,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 6,
+              "pred": 7,
+              "oracle_mask_diagnostic": 5,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 7,
+              "pred": 11,
+              "oracle_mask_diagnostic": 11,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 8,
+              "pred": 1,
+              "oracle_mask_diagnostic": 1,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 9,
+              "pred": 11,
+              "oracle_mask_diagnostic": 15,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 10,
+              "pred": 5,
+              "oracle_mask_diagnostic": 6,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 11,
+              "pred": 5,
+              "oracle_mask_diagnostic": 1,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 12,
+              "pred": 11,
+              "oracle_mask_diagnostic": 11,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 13,
+              "pred": 15,
+              "oracle_mask_diagnostic": 15,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 14,
+              "pred": 13,
+              "oracle_mask_diagnostic": 14,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 15,
+              "pred": 6,
+              "oracle_mask_diagnostic": 6,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 16,
+              "pred": 12,
+              "oracle_mask_diagnostic": 12,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 17,
+              "pred": 9,
+              "oracle_mask_diagnostic": 13,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 18,
+              "pred": 6,
+              "oracle_mask_diagnostic": 5,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 19,
+              "pred": 11,
+              "oracle_mask_diagnostic": 15,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 20,
+              "pred": 7,
+              "oracle_mask_diagnostic": 4,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 21,
+              "pred": 5,
+              "oracle_mask_diagnostic": 3,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 22,
+              "pred": 5,
+              "oracle_mask_diagnostic": 6,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 23,
+              "pred": 5,
+              "oracle_mask_diagnostic": 5,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 24,
+              "pred": 7,
+              "oracle_mask_diagnostic": 3,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 25,
+              "pred": 9,
+              "oracle_mask_diagnostic": 9,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 26,
+              "pred": 8,
+              "oracle_mask_diagnostic": 10,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 27,
+              "pred": 4,
+              "oracle_mask_diagnostic": 9,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 28,
+              "pred": 9,
+              "oracle_mask_diagnostic": 13,
+              "exact": false,
+              "invalid": true,
+              "invalid_numeric": true,
+              "opposed_relations": false
+            }
+          ],
+          "H1": 0,
+          "H4": 0,
+          "H16": 0,
+          "H90": 0
+        },
+        "ce_control": {
+          "prefix": 0,
+          "stop_at": 8,
+          "steps": [
+            {
+              "step": 1,
+              "pred": 14,
+              "oracle_mask_diagnostic": 11,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 2,
+              "pred": 2,
+              "oracle_mask_diagnostic": 10,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 3,
+              "pred": 2,
+              "oracle_mask_diagnostic": 2,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 4,
+              "pred": 10,
+              "oracle_mask_diagnostic": 6,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 5,
+              "pred": 2,
+              "oracle_mask_diagnostic": 0,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 6,
+              "pred": 11,
+              "oracle_mask_diagnostic": 5,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 7,
+              "pred": 11,
+              "oracle_mask_diagnostic": 11,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 8,
+              "pred": 1,
+              "oracle_mask_diagnostic": 1,
+              "exact": false,
+              "invalid": true,
+              "invalid_numeric": true,
+              "opposed_relations": false
+            }
+          ],
+          "H1": 0,
+          "H4": 0,
+          "H16": 0,
+          "H90": 0
+        },
+        "paired_swap": {
+          "prefix": 0,
+          "stop_at": 5,
+          "steps": [
+            {
+              "step": 1,
+              "pred": 14,
+              "oracle_mask_diagnostic": 11,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 2,
+              "pred": 2,
+              "oracle_mask_diagnostic": 10,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 3,
+              "pred": 2,
+              "oracle_mask_diagnostic": 2,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 4,
+              "pred": 10,
+              "oracle_mask_diagnostic": 6,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 5,
+              "pred": 10,
+              "oracle_mask_diagnostic": 0,
+              "exact": false,
+              "invalid": true,
+              "invalid_numeric": true,
+              "opposed_relations": false
+            }
+          ],
+          "H1": 0,
+          "H4": 0,
+          "H16": 0,
+          "H90": 0
+        }
+      }
+    },
+    {
+      "ws": 1092303069,
+      "model_seed": 1023,
+      "group": "scrambled",
+      "hidden_rule_diagnostic": [
+        2,
+        4,
+        1,
+        3
+      ],
+      "models": {
+        "F17_query_attention": {
+          "prefix": 1,
+          "stop_at": 7,
+          "steps": [
+            {
+              "step": 1,
+              "pred": 10,
+              "oracle_mask_diagnostic": 10,
+              "exact": true,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 2,
+              "pred": 9,
+              "oracle_mask_diagnostic": 15,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 3,
+              "pred": 5,
+              "oracle_mask_diagnostic": 1,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 4,
+              "pred": 2,
+              "oracle_mask_diagnostic": 8,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 5,
+              "pred": 3,
+              "oracle_mask_diagnostic": 11,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 6,
+              "pred": 6,
+              "oracle_mask_diagnostic": 6,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 7,
+              "pred": 2,
+              "oracle_mask_diagnostic": 14,
+              "exact": false,
+              "invalid": true,
+              "invalid_numeric": true,
+              "opposed_relations": false
+            }
+          ],
+          "H1": 1,
+          "H4": 0,
+          "H16": 0,
+          "H90": 0
+        },
+        "ce_control": {
+          "prefix": 1,
+          "stop_at": 14,
+          "steps": [
+            {
+              "step": 1,
+              "pred": 10,
+              "oracle_mask_diagnostic": 10,
+              "exact": true,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 2,
+              "pred": 11,
+              "oracle_mask_diagnostic": 15,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 3,
+              "pred": 1,
+              "oracle_mask_diagnostic": 1,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 4,
+              "pred": 8,
+              "oracle_mask_diagnostic": 8,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 5,
+              "pred": 3,
+              "oracle_mask_diagnostic": 11,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 6,
+              "pred": 6,
+              "oracle_mask_diagnostic": 6,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 7,
+              "pred": 4,
+              "oracle_mask_diagnostic": 14,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 8,
+              "pred": 4,
+              "oracle_mask_diagnostic": 4,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 9,
+              "pred": 10,
+              "oracle_mask_diagnostic": 2,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 10,
+              "pred": 2,
+              "oracle_mask_diagnostic": 0,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 11,
+              "pred": 9,
+              "oracle_mask_diagnostic": 1,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 12,
+              "pred": 4,
+              "oracle_mask_diagnostic": 8,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 13,
+              "pred": 7,
+              "oracle_mask_diagnostic": 13,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 14,
+              "pred": 7,
+              "oracle_mask_diagnostic": 10,
+              "exact": false,
+              "invalid": true,
+              "invalid_numeric": true,
+              "opposed_relations": false
+            }
+          ],
+          "H1": 1,
+          "H4": 0,
+          "H16": 0,
+          "H90": 0
+        },
+        "paired_swap": {
+          "prefix": 1,
+          "stop_at": 4,
+          "steps": [
+            {
+              "step": 1,
+              "pred": 10,
+              "oracle_mask_diagnostic": 10,
+              "exact": true,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 2,
+              "pred": 11,
+              "oracle_mask_diagnostic": 15,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 3,
+              "pred": 1,
+              "oracle_mask_diagnostic": 1,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 4,
+              "pred": 14,
+              "oracle_mask_diagnostic": 8,
+              "exact": false,
+              "invalid": true,
+              "invalid_numeric": true,
+              "opposed_relations": false
+            }
+          ],
+          "H1": 1,
+          "H4": 0,
+          "H16": 0,
+          "H90": 0
+        }
+      }
+    },
+    {
+      "ws": 1092305342,
+      "model_seed": 1023,
+      "group": "scrambled",
+      "hidden_rule_diagnostic": [
+        4,
+        2,
+        3,
+        1
+      ],
+      "models": {
+        "F17_query_attention": {
+          "prefix": 2,
+          "stop_at": 5,
+          "steps": [
+            {
+              "step": 1,
+              "pred": 6,
+              "oracle_mask_diagnostic": 6,
+              "exact": true,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 2,
+              "pred": 12,
+              "oracle_mask_diagnostic": 12,
+              "exact": true,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 3,
+              "pred": 6,
+              "oracle_mask_diagnostic": 14,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 4,
+              "pred": 10,
+              "oracle_mask_diagnostic": 10,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 5,
+              "pred": 15,
+              "oracle_mask_diagnostic": 13,
+              "exact": false,
+              "invalid": true,
+              "invalid_numeric": true,
+              "opposed_relations": false
+            }
+          ],
+          "H1": 1,
+          "H4": 0,
+          "H16": 0,
+          "H90": 0
+        },
+        "ce_control": {
+          "prefix": 2,
+          "stop_at": 3,
+          "steps": [
+            {
+              "step": 1,
+              "pred": 6,
+              "oracle_mask_diagnostic": 6,
+              "exact": true,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 2,
+              "pred": 12,
+              "oracle_mask_diagnostic": 12,
+              "exact": true,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 3,
+              "pred": 7,
+              "oracle_mask_diagnostic": 14,
+              "exact": false,
+              "invalid": true,
+              "invalid_numeric": true,
+              "opposed_relations": false
+            }
+          ],
+          "H1": 1,
+          "H4": 0,
+          "H16": 0,
+          "H90": 0
+        },
+        "paired_swap": {
+          "prefix": 2,
+          "stop_at": 6,
+          "steps": [
+            {
+              "step": 1,
+              "pred": 6,
+              "oracle_mask_diagnostic": 6,
+              "exact": true,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 2,
+              "pred": 12,
+              "oracle_mask_diagnostic": 12,
+              "exact": true,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 3,
+              "pred": 10,
+              "oracle_mask_diagnostic": 14,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 4,
+              "pred": 7,
+              "oracle_mask_diagnostic": 10,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 5,
+              "pred": 14,
+              "oracle_mask_diagnostic": 13,
+              "exact": false,
+              "invalid": false,
+              "invalid_numeric": false,
+              "opposed_relations": false
+            },
+            {
+              "step": 6,
+              "pred": 7,
+              "oracle_mask_diagnostic": 1,
+              "exact": false,
+              "invalid": true,
+              "invalid_numeric": true,
+              "opposed_relations": false
+            }
+          ],
+          "H1": 1,
+          "H4": 0,
+          "H16": 0,
+          "H90": 0
+        }
+      }
+    }
+  ]
+}

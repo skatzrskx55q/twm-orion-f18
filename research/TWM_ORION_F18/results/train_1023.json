@@ -1,0 +1,113 @@
+{
+  "parent_seed": 823,
+  "model_seed": 1023,
+  "protocol_sha256": "031a0416c26387b70e6661c80b6ff905d822c851c1c2ea7f7209a4eeda543a28",
+  "train_pairs": 112,
+  "dev_pairs": 40,
+  "train_attempts": 381,
+  "dev_attempts": 128,
+  "arms": {
+    "ce_control": {
+      "step": 60,
+      "selected_dev": {
+        "individual_correct": 35,
+        "n": 80,
+        "both_correct": 0,
+        "pairs": 40,
+        "predictions_different": 0,
+        "ce": 1.7942569255828857,
+        "step": 60
+      },
+      "history": [
+        {
+          "individual_correct": 35,
+          "n": 80,
+          "both_correct": 0,
+          "pairs": 40,
+          "predictions_different": 0,
+          "ce": 1.7942569255828857,
+          "step": 60
+        },
+        {
+          "individual_correct": 35,
+          "n": 80,
+          "both_correct": 0,
+          "pairs": 40,
+          "predictions_different": 0,
+          "ce": 1.8277881145477295,
+          "step": 120
+        },
+        {
+          "individual_correct": 34,
+          "n": 80,
+          "both_correct": 0,
+          "pairs": 40,
+          "predictions_different": 2,
+          "ce": 1.925034523010254,
+          "step": 180
+        },
+        {
+          "individual_correct": 33,
+          "n": 80,
+          "both_correct": 0,
+          "pairs": 40,
+          "predictions_different": 4,
+          "ce": 2.3821542263031006,
+          "step": 240
+        }
+      ],
+      "checkpoint_sha256": "4e7eec674adc53e9c811c26629ac7cf31d2c0df956a768bc67d3152607096487"
+    },
+    "paired_swap": {
+      "step": 240,
+      "selected_dev": {
+        "individual_correct": 32,
+        "n": 80,
+        "both_correct": 2,
+        "pairs": 40,
+        "predictions_different": 8,
+        "ce": 2.5403389930725098,
+        "step": 240
+      },
+      "history": [
+        {
+          "individual_correct": 35,
+          "n": 80,
+          "both_correct": 0,
+          "pairs": 40,
+          "predictions_different": 0,
+          "ce": 1.7943003177642822,
+          "step": 60
+        },
+        {
+          "individual_correct": 35,
+          "n": 80,
+          "both_correct": 0,
+          "pairs": 40,
+          "predictions_different": 1,
+          "ce": 1.831446647644043,
+          "step": 120
+        },
+        {
+          "individual_correct": 34,
+          "n": 80,
+          "both_correct": 0,
+          "pairs": 40,
+          "predictions_different": 1,
+          "ce": 2.0790138244628906,
+          "step": 180
+        },
+        {
+          "individual_correct": 32,
+          "n": 80,
+          "both_correct": 2,
+          "pairs": 40,
+          "predictions_different": 8,
+          "ce": 2.5403389930725098,
+          "step": 240
+        }
+      ],
+      "checkpoint_sha256": "7a47f31db8bee7b2961f3f2baa7d8376a0483d8d8180cd5263455700949afbda"
+    }
+  }
+}

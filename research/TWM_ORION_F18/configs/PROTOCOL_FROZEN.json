@@ -1,0 +1,13 @@
+{
+  "project":"TWM ORION","stage":"F18","date":"2026-11-02","status":"FROZEN_PRE_TRAIN_EXAM",
+  "hypothesis":"Paired counterfactual observations of same query world, with distinct compatible next states and distinguishable observational histories, plus a context-switch ranking objective improve causal use of support over matched single-example cross entropy, without modifying generator/executor.",
+  "parent":"F17 QuerySupportEnergy with frozen F16/F15/F9 reference; historical NC3 unchanged",
+  "seed_pairs":[{"parent":821,"model":1021},{"parent":823,"model":1023}],
+  "world_ids":{"train":930000000,"dev":940000000,"exam":950000000,"paired_exam":960000000,"rollout":970000000},
+  "dataset":{"train_pairs_per_seed":112,"dev_pairs_per_seed":40,"exam_worlds_per_seed":96,"paired_exam_pairs_per_seed":24,"max_world_attempts_per_requested_pair":20,"train_graphs":["ring","hub","chain"],"exam_graphs":["ladder","triadbridge"],"train_laws":"unchanged F16 16 train permutations","dev_laws":"unchanged F16 4 dev permutations","exam_laws":"unchanged F16 4 previously tested exam permutations; fresh query world IDs","support_n":4},
+  "training":{"arms":["ce_control","paired_swap"],"steps":240,"eval_steps":[60,120,180,240],"batch_pairs":32,"lr":0.0006,"weight_decay":0.00001,"clip":2.0,"anchor":0.0005,"swap_margin":1.0,"swap_weight":0.5,"checkpoint_selection":"DEV exact state/mask first; CE tie-break; training pair DEV is a selected distribution, not representative generalization"},
+  "rollout":{"episodes_per_seed":{"ood":4,"familiar":2,"scrambled":2},"horizon":90,"horizons":[1,4,16,90]},
+  "primary":"OOD H90 on matching autonomous episodes","promotion":{"at_least_one_extra_ood_H90":true,"no_familiar_H4_regression":true,"exam_state_gain_over_ce_control":true},
+  "restrictions":{"freeze_all_parents":true,"no_gold_or_rule_id_in_model_inputs":true,"oracle_only_for_train_labels_diagnostics":true,"no_feasibility_filter":true,"no_state_repair":true,"neutral_executor":true,"same_architecture_and_data_between_arms":true,"exam_after_checkpoint_freeze":true},
+  "limitations":["Offline pair mining uses teacher labels and next-state distinctions to select training/diagnostic pairs; such selection is NOT inference.","Synthetic 24 priority permutation family is fully programmatic in teacher, not an unseen physical law.","F16 held-out law permutations were opened in earlier experiments; fresh exam states only.","A paired selected exam is diagnostic, not substitute for the unfiltered one-shot and H90 exams."]
+}

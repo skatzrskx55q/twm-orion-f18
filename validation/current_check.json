@@ -1,0 +1,9 @@
+{
+  "name": "f18",
+  "exit_code": 0,
+  "seconds": 5.94,
+  "command": [
+    "python",
+    "code/repro_check.py"
+  ]
+}
